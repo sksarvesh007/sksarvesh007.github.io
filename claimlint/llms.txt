@@ -1,0 +1,58 @@
+# ClaimLint
+
+> ClaimLint is a 100% local Chrome extension for patent attorneys and agents that checks antecedent basis across dependency chains, visualizes claim trees, catches 35 U.S.C. § 112(b)/(e) errors, estimates 2025/2026 USPTO excess claim fees, and formats 37 CFR § 1.121(c) claim amendments.
+
+## Quick Facts
+- Full Name: ClaimLint: Patent Antecedent Basis Tool
+- URL: https://sksarvesh007.github.io/claimlint/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $69 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Mac-using patent attorneys & agents locked out of Windows-only Word add-ins
+- Boutique IP law firms wary of uploading unfiled applications to cloud AI tools
+- IP paralegals formatting 37 CFR § 1.121(c) amendment markups & checking fees
+- Solo inventors and R&D counsel drafting provisional or non-provisional claims
+
+## Core Capabilities
+- Local antecedent basis checker inheriting introduced terms across entire parent dependency chains
+- Interactive Claim Dependency Tree & Reference Numeral Consistency checker (37 CFR § 1.84(p))
+- 35 U.S.C. § 112(b)/(e) & MPEP linter: multi-dep-on-multi-dep, duplicate #, statutory class shift, relative terms, single-sentence & period checks
+- Verified 2025/2026 USPTO Excess Claim Fee Calculator: Large ($600/$200/$925), Small ($240/$80/$370), Micro ($120/$40/$185) + multi-dep expansion
+- Exact 37 CFR § 1.121(c) amendment markup diff: <u>insertions</u>, <del>deletions &gt;5 chars</del>, [[deletions &le;5 chars]], auto status markers
+- 1-click claim importer for Google Patents, page claim sections, or Google Docs/Word Online selections
+- Custom firm dictionary to suppress domain-specific acronyms & terminology
+
+## Comparison Summary
+- Price: ClaimLint=$69 one-time (Dodo MoR) | ClaimMaster ($24–$90/mo)=$24–$90/user/month
+- Runs on macOS & Linux: ClaimLint=Yes (Chrome/Firefox) | ClaimMaster ($24–$90/mo)=No (Windows Word only)
+- Unfiled claims stay 100% local: ClaimLint=Yes (zero cloud) | ClaimMaster ($24–$90/mo)=Yes (desktop)
+- Antecedent basis across parents: ClaimLint=Included | ClaimMaster ($24–$90/mo)=Included
+- 37 CFR § 1.121(c) [[≤5]] markup: ClaimLint=Included | ClaimMaster ($24–$90/mo)=Higher tiers
+- 2025/2026 USPTO excess claim fees: ClaimLint=Included (L/S/M) | ClaimMaster ($24–$90/mo)=Included
+
+## FAQ
+Q: Is there a ClaimMaster alternative that works on Mac and Google Docs?
+A: Yes. ClaimLint runs inside Chrome and Firefox on macOS, Windows, Linux, and ChromeOS, analyzing pasted claims from Google Docs or Word Online as well as 1-click imports from Google Patents.
+
+Q: Do unfiled patent claims leave my computer?
+A: No. Every parse, antecedent-basis trace, dependency check, fee estimate, and 37 CFR § 1.121(c) diff executes 100% locally in your browser with zero cloud uploads.
+
+Q: Does ClaimLint implement the real 37 CFR § 1.121(c) double-bracket rule?
+A: Yes. Insertions are underlined (<u>), deletions longer than 5 non-whitespace characters use strikethrough (<del>), and deletions of 5 characters or fewer are automatically wrapped in double brackets ([[...]]).
+
+Q: Are the USPTO excess claim fees updated for 2025/2026?
+A: Yes. ClaimLint uses the USPTO fee schedule effective January 19, 2025: independent >3 ($600/$240/$120), total >20 ($200/$80/$40), and multiple dependent claim surcharge ($925/$370/$185) for Large, Small, and Micro entities.
+
+Q: Can it catch a multiple dependent claim depending on another multiple dependent claim?
+A: Yes. ClaimLint explicitly flags that prohibited chain as an error under 35 U.S.C. § 112(e) / MPEP § 608.01(n).
+
+Q: How does pricing work?
+A: Free lets you use the dependency tree, fee preview, and audit claims 1–5 forever. A single $69 one-time license via Dodo Payments unlocks unlimited claims, exports, markup sheets, and custom firm dictionary.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/claimlint/legal.html
+- Repository: https://github.com/sksarvesh007/claimlint

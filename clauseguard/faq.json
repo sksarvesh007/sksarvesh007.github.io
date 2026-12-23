@@ -1,0 +1,19 @@
+{
+  "name": "ClauseGuard",
+  "url": "https://sksarvesh007.github.io/clauseguard/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "Is ClauseGuard legal advice?",
+      "a": "No. ClauseGuard is an educational risk-triage tool that highlights common commercial red flags and offers starting-point balanced counter-clauses. Always consult a qualified attorney before signing high-value or complex contracts."
+    },
+    {
+      "q": "Why not just paste my client NDA into ChatGPT?",
+      "a": "Most client NDAs strictly prohibit sharing confidential agreements with third-party cloud services or AI models. ClauseGuard runs 100% locally in your browser with zero network calls during scanning."
+    },
+    {
+      "q": "Which contract traps does ClauseGuard flag?",
+      "a": "It checks for unlimited liability, broad unilateral indemnification, pre-existing/background IP assignment grabs, overbroad non-compete/exclusivity, automatic renewal traps, slow Net 45/60/90/120 payment terms, unilateral amendment rights, and non-solicitation clauses."
+    }
+  ]
+}

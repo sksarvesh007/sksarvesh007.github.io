@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ProofZip: Web Evidence &amp; SHA-256 Capture — Local Chrome Extension</title>
+  <meta name="description" content="100% local tamper-evident web capture: PNG, DOM HTML, SHA-256 manifest, hash-chained case log &amp; offline drag-drop VERIFY.html." />
+  <meta name="keywords" content="web evidence capture Chrome extension, SHA-256 screenshot evidence tool, Page Vault alternative one time, Hunchly Chrome extension alternative, tamper evident webpage archive zip, DMCA screenshot proof tool, OSINT web capture offline verifier, chargeback evidence webpage capture" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/proofzip/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ProofZip: Web Evidence &amp; SHA-256 Capture" />
+  <meta property="og:description" content="100% local tamper-evident web capture: PNG, DOM HTML, SHA-256 manifest, hash-chained case log &amp; offline drag-drop VERIFY.html." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/proofzip/" />
+  <meta property="og:site_name" content="ProofZip" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ProofZip: Web Evidence &amp; SHA-256 Capture" />
+  <meta name="twitter:description" content="100% local tamper-evident web capture: PNG, DOM HTML, SHA-256 manifest, hash-chained case log &amp; offline drag-drop VERIFY.html." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/proofzip/#app",
+      "name": "ProofZip: Web Evidence & SHA-256 Capture",
+      "alternateName": "ProofZip",
+      "description": "ProofZip is a 100% local Chrome extension that seals web pages into tamper-evident .zip evidence bundles containing a PNG screenshot, DOM HTML, UTC metadata, SHA-256 manifest, hash-chained case log, and an offline VERIFY.html file.",
+      "url": "https://sksarvesh007.github.io/proofzip/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "Captures PNG screenshot, serialized DOM HTML, visible text transcript, links/images JSON, and UTC metadata",
+        "Native Web Crypto API SHA-256 digest generated for every artifact + canonical Bundle Root Hash",
+        "Hash-chained Case/Matter logs linking each capture to the previous bundle hash for tamper detection",
+        "Self-contained offline VERIFY.html inside every .zip — anyone can verify integrity with zero internet",
+        "Printable Certificate of Web Capture Integrity (CERTIFICATE.html) & Chain-of-Custody CSV register",
+        "100% zero-cloud architecture — sensitive investigations never touch third-party servers"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "ProofZip Pro (One-Time License)",
+          "price": "49",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How is ProofZip different from a normal screenshot extension like GoFullPage?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A regular screenshot PNG can be edited without leaving evidence. ProofZip bundles the PNG, serialized DOM HTML, visible text, links, UTC metadata, a SHA-256 manifest, and an offline VERIFY.html file so recipients can cryptographically confirm nothing changed after capture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is ProofZip a court-certified affidavit or notarization service?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, and we state that clearly. ProofZip produces a local cryptographic SHA-256 technical preservation record relative to capture time. For formal litigation requiring third-party trusted timestamps, pair ProofZip archives with an RFC 3161 TSA or witness declaration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ProofZip upload my screenshots or URLs to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Never. All capture, hashing, ZIP sealing, and verification happen locally inside your browser using the Web Crypto API. The only optional network request is Dodo Payments license validation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the offline VERIFY.html file work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Extract the .zip and double-click VERIFY.html in any modern browser—even completely offline. Drop the extracted files onto the page and VERIFY.html recomputes SHA-256 hashes locally, showing green VERIFIED or red MISMATCH badges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is the best buyer for ProofZip?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Boutique law firms, paralegals, HR investigators, IP/DMCA enforcement agents, e-commerce sellers fighting chargebacks, landlords, journalists, and OSINT analysts who need tamper-evident captures without paying $99–$195/month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a free plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Free includes 3 sealed .zip evidence exports every month (resets automatically each UTC month) with the full SHA-256 manifest and offline verifier."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ProofZip",
+          "item": "https://sksarvesh007.github.io/proofzip/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #b45309; --accent-soft: #fef3c7; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">ProofZip</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $49</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>Seal Any Web Page with SHA-256 Hashes &amp; an Offline Verifier in One Click.</h1>
+      <p class="lead">ProofZip is a 100% local Chrome extension that seals web pages into tamper-evident .zip evidence bundles containing a PNG screenshot, DOM HTML, UTC metadata, SHA-256 manifest, hash-chained case log, and an offline VERIFY.html file.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock ProofZip Pro ($49 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>Captures PNG screenshot, serialized DOM HTML, visible text transcript, links/images JSON, and UTC metadata</li>
+<li>Native Web Crypto API SHA-256 digest generated for every artifact + canonical Bundle Root Hash</li>
+<li>Hash-chained Case/Matter logs linking each capture to the previous bundle hash for tamper detection</li>
+<li>Self-contained offline VERIFY.html inside every .zip — anyone can verify integrity with zero internet</li>
+<li>Printable Certificate of Web Capture Integrity (CERTIFICATE.html) &amp; Chain-of-Custody CSV register</li>
+<li>100% zero-cloud architecture — sensitive investigations never touch third-party servers</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">IP, DMCA, and brand-protection teams capturing counterfeit or infringing listings</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">E-commerce merchants defending Stripe/PayPal/card chargeback disputes</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">HR, compliance, and trust-and-safety teams preserving policy or conduct records</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Paralegals, journalists, landlords, and OSINT investigators archiving volatile pages</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>ProofZip ($49 LTD)</th><th>Page Vault ($99–$195/mo)</th><th>GoFullPage (Free)</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$49 one-time (Dodo MoR)</td><td>~$99–$195/mo or $199/job</td><td>Free screenshot only</td></tr>
+<tr><td><strong>PNG + DOM HTML + Text + Links</strong></td><td>Included (.zip)</td><td>Yes (cloud vault)</td><td>Image/PDF only</td></tr>
+<tr><td><strong>SHA-256 manifest + Root Hash</strong></td><td>Included</td><td>Yes</td><td>No</td></tr>
+<tr><td><strong>Offline drag-drop VERIFY.html</strong></td><td>Included</td><td>No (proprietary vault)</td><td>No</td></tr>
+<tr><td><strong>Hash-chained Case Log</strong></td><td>Included</td><td>Platform-dependent</td><td>No</td></tr>
+<tr><td><strong>Privacy / Data Location</strong></td><td>100% local on your machine</td><td>Third-party cloud storage</td><td>Local image only</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>United States</h3><p>Ideal for DMCA takedowns, e-commerce chargeback evidence packets, HR documentation, and preliminary civil preservation before formal RFC 3161 notarization.</p></div>
+<div class="card"><h3>European Union &amp; UK</h3><p>Zero external data collection supports strict GDPR confidentiality when capturing pages containing personal or workplace data.</p></div>
+<div class="card"><h3>India &amp; APAC</h3><p>Built for cyber-cell complaints, trademark policing, marketplace disputes, and client-side compliance archiving without foreign cloud transfers.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $49 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>3 sealed .zip evidence exports per month forever including PNG, DOM HTML, metadata, SHA-256 manifest &amp; offline VERIFY.html.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$49</div>
+          <p>$49 one-time (Dodo Payments): Unlimited sealed .zip exports, printable CERTIFICATE.html technical record, and Chain-of-Custody CSV register.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>How is ProofZip different from a normal screenshot extension like GoFullPage?</summary><p>A regular screenshot PNG can be edited without leaving evidence. ProofZip bundles the PNG, serialized DOM HTML, visible text, links, UTC metadata, a SHA-256 manifest, and an offline VERIFY.html file so recipients can cryptographically confirm nothing changed after capture.</p></details>
+<details><summary>Is ProofZip a court-certified affidavit or notarization service?</summary><p>No, and we state that clearly. ProofZip produces a local cryptographic SHA-256 technical preservation record relative to capture time. For formal litigation requiring third-party trusted timestamps, pair ProofZip archives with an RFC 3161 TSA or witness declaration.</p></details>
+<details><summary>Does ProofZip upload my screenshots or URLs to any server?</summary><p>Never. All capture, hashing, ZIP sealing, and verification happen locally inside your browser using the Web Crypto API. The only optional network request is Dodo Payments license validation.</p></details>
+<details><summary>How does the offline VERIFY.html file work?</summary><p>Extract the .zip and double-click VERIFY.html in any modern browser—even completely offline. Drop the extracted files onto the page and VERIFY.html recomputes SHA-256 hashes locally, showing green VERIFIED or red MISMATCH badges.</p></details>
+<details><summary>Who is the best buyer for ProofZip?</summary><p>Boutique law firms, paralegals, HR investigators, IP/DMCA enforcement agents, e-commerce sellers fighting chargebacks, landlords, journalists, and OSINT analysts who need tamper-evident captures without paying $99–$195/month.</p></details>
+<details><summary>Is there a free plan?</summary><p>Yes. Free includes 3 sealed .zip evidence exports every month (resets automatically each UTC month) with the full SHA-256 manifest and offline verifier.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 ProofZip · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

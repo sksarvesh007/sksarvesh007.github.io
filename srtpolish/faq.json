@@ -1,0 +1,23 @@
+{
+  "name": "SRTPolish",
+  "url": "https://sksarvesh007.github.io/srtpolish/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "What CPS reading speed and line length does SRTPolish check?",
+      "a": "By default SRTPolish checks 17 characters per second (CPS), 42 characters per line, maximum 2 lines per cue, minimum 0.83s duration, maximum 7.0s duration, and overlapping timestamps."
+    },
+    {
+      "q": "Can it convert SRT to WebVTT without uploading my client script?",
+      "a": "Yes. All parsing, overlap fixing, timestamp shifting, and SRT↔VTT conversion run 100% locally in your browser."
+    },
+    {
+      "q": "How does the overlap auto-fixer work?",
+      "a": "It shifts all cues by your chosen millisecond offset and trims preceding cue end times to preserve at least an 83ms (~2 frames at 24fps) clean gap before the next cue starts."
+    },
+    {
+      "q": "What formats are supported?",
+      "a": "Standard SubRip (.srt) and WebVTT (.vtt) with comma or dot millisecond timestamps."
+    }
+  ]
+}

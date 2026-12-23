@@ -1,0 +1,31 @@
+{
+  "name": "ClaimLint",
+  "url": "https://sksarvesh007.github.io/claimlint/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "Is there a ClaimMaster alternative that works on Mac and Google Docs?",
+      "a": "Yes. ClaimLint runs inside Chrome and Firefox on macOS, Windows, Linux, and ChromeOS, analyzing pasted claims from Google Docs or Word Online as well as 1-click imports from Google Patents."
+    },
+    {
+      "q": "Do unfiled patent claims leave my computer?",
+      "a": "No. Every parse, antecedent-basis trace, dependency check, fee estimate, and 37 CFR § 1.121(c) diff executes 100% locally in your browser with zero cloud uploads."
+    },
+    {
+      "q": "Does ClaimLint implement the real 37 CFR § 1.121(c) double-bracket rule?",
+      "a": "Yes. Insertions are underlined (<u>), deletions longer than 5 non-whitespace characters use strikethrough (<del>), and deletions of 5 characters or fewer are automatically wrapped in double brackets ([[...]])."
+    },
+    {
+      "q": "Are the USPTO excess claim fees updated for 2025/2026?",
+      "a": "Yes. ClaimLint uses the USPTO fee schedule effective January 19, 2025: independent >3 ($600/$240/$120), total >20 ($200/$80/$40), and multiple dependent claim surcharge ($925/$370/$185) for Large, Small, and Micro entities."
+    },
+    {
+      "q": "Can it catch a multiple dependent claim depending on another multiple dependent claim?",
+      "a": "Yes. ClaimLint explicitly flags that prohibited chain as an error under 35 U.S.C. § 112(e) / MPEP § 608.01(n)."
+    },
+    {
+      "q": "How does pricing work?",
+      "a": "Free lets you use the dependency tree, fee preview, and audit claims 1–5 forever. A single $69 one-time license via Dodo Payments unlocks unlimited claims, exports, markup sheets, and custom firm dictionary."
+    }
+  ]
+}

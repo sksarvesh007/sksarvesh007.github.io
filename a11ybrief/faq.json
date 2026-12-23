@@ -1,0 +1,31 @@
+{
+  "name": "A11yBrief",
+  "url": "https://sksarvesh007.github.io/a11ybrief/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "What is the best one-time alternative to axe DevTools Pro for agencies?",
+      "a": "A11yBrief provides local WCAG 2.2 A/AA and EN 301 549 auditing, saved remediation diffs, CSV/Markdown ticket exports, and white-label client HTML/PDF reports for a single $49 one-time payment instead of $650–$720/year per seat."
+    },
+    {
+      "q": "Does A11yBrief map issues to the European Accessibility Act (EAA / EN 301 549)?",
+      "a": "Yes. Every one of the 24 automated rules displays its exact WCAG 2.2 criterion, conformance level (A or AA), and corresponding EN 301 549 clause number (such as 9.1.4.3 and 9.2.5.8), and includes an Accessibility Statement HTML generator."
+    },
+    {
+      "q": "Can I audit password-protected or localhost staging sites privately?",
+      "a": "Yes. A11yBrief uses only activeTab, scripting, storage, and downloads permissions with zero external servers or cloud uploads, making it safe for NDA and pre-launch client sites."
+    },
+    {
+      "q": "Does A11yBrief replace manual screen-reader testing?",
+      "a": "No. Like all automated accessibility checkers, A11yBrief catches structural, contrast, ARIA, target-size, and labeling defects automatically and explicitly recommends pairing reports with manual keyboard and assistive-technology checks."
+    },
+    {
+      "q": "How does the white-label PDF report work?",
+      "a": "Open the Report Studio, upload your agency logo (stored locally as a data URL), choose your brand accent color, fill in Client and Auditor details, and click Print / Save as PDF to produce a clean, unwatermarked client deliverable."
+    },
+    {
+      "q": "How are payments and license keys handled?",
+      "a": "Payments are processed via Dodo Payments (Merchant of Record handling global VAT/GST/sales tax). Paste the emailed license key into the Plan tab to unlock Pro features permanently."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# SRTPolish
+
+> SRTPolish is a 100% local Chrome extension that audits SRT and WebVTT subtitle files against Netflix and BBC reading-speed rules (CPS, 42-character lines, max 2 lines, overlaps, duration bounds), fixes overlaps with configurable gaps, shifts timestamps, and converts SRT ↔ VTT.
+
+## Quick Facts
+- Full Name: SRTPolish: Subtitle SRT/VTT QC Tool
+- URL: https://sksarvesh007.github.io/srtpolish/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $29 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Freelance video editors, subtitlers, and localization agencies
+- YouTube channels, podcast clippers, and SaaS demo producers
+- Online course creators shipping accessible captions in SRT & WebVTT
+
+## Core Capabilities
+- Netflix/BBC-style QC: reading speed (CPS), 42-char line limit, max 2 lines per cue
+- Detects overlapping timestamps, negative/zero durations, <0.83s flashes, and >7s hangs
+- One-click overlap auto-fixer enforcing clean 83ms (2-frame) minimum inter-cue gaps
+- Positive/negative millisecond time-shift sync tool
+- Lossless SRT ↔ WebVTT format converter with instant local file download
+
+## Comparison Summary
+- Price: SRTPolish=$29 one-time (Dodo MoR) | Cloud Caption SaaS ($29–$79/mo)=$348–$948/year
+- Netflix/BBC CPS & 42-char QC: SRTPolish=Instant | Cloud Caption SaaS ($29–$79/mo)=Often hidden
+- Auto-fix overlaps + 83ms gap: SRTPolish=1 click | Cloud Caption SaaS ($29–$79/mo)=Limited
+- SRT ↔ WebVTT export: SRTPolish=Included | Cloud Caption SaaS ($29–$79/mo)=Watermarked/capped
+- Zero-upload privacy: SRTPolish=100% local | Cloud Caption SaaS ($29–$79/mo)=Uploaded to cloud
+
+## FAQ
+Q: What CPS reading speed and line length does SRTPolish check?
+A: By default SRTPolish checks 17 characters per second (CPS), 42 characters per line, maximum 2 lines per cue, minimum 0.83s duration, maximum 7.0s duration, and overlapping timestamps.
+
+Q: Can it convert SRT to WebVTT without uploading my client script?
+A: Yes. All parsing, overlap fixing, timestamp shifting, and SRT↔VTT conversion run 100% locally in your browser.
+
+Q: How does the overlap auto-fixer work?
+A: It shifts all cues by your chosen millisecond offset and trims preceding cue end times to preserve at least an 83ms (~2 frames at 24fps) clean gap before the next cue starts.
+
+Q: What formats are supported?
+A: Standard SubRip (.srt) and WebVTT (.vtt) with comma or dot millisecond timestamps.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/srtpolish/legal.html
+- Repository: https://github.com/sksarvesh007/srtpolish

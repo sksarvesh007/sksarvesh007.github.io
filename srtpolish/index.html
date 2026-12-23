@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SRTPolish: Subtitle SRT/VTT QC Tool — Local Chrome Extension</title>
+  <meta name="description" content="100% local subtitle QC studio: Netflix/BBC CPS reading speed, 42-char lines, overlap auto-fix, time-shift &amp; SRT↔VTT export." />
+  <meta name="keywords" content="SRT QC checker Chrome extension, Netflix CPS subtitle checker online, fix overlapping SRT timestamps, SRT to VTT converter offline local, 42 character subtitle line checker, subtitle time shift Chrome extension" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/srtpolish/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SRTPolish: Subtitle SRT/VTT QC Tool" />
+  <meta property="og:description" content="100% local subtitle QC studio: Netflix/BBC CPS reading speed, 42-char lines, overlap auto-fix, time-shift &amp; SRT↔VTT export." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/srtpolish/" />
+  <meta property="og:site_name" content="SRTPolish" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SRTPolish: Subtitle SRT/VTT QC Tool" />
+  <meta name="twitter:description" content="100% local subtitle QC studio: Netflix/BBC CPS reading speed, 42-char lines, overlap auto-fix, time-shift &amp; SRT↔VTT export." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/srtpolish/#app",
+      "name": "SRTPolish: Subtitle SRT/VTT QC Tool",
+      "alternateName": "SRTPolish",
+      "description": "SRTPolish is a 100% local Chrome extension that audits SRT and WebVTT subtitle files against Netflix and BBC reading-speed rules (CPS, 42-character lines, max 2 lines, overlaps, duration bounds), fixes overlaps with configurable gaps, shifts timestamps, and converts SRT ↔ VTT.",
+      "url": "https://sksarvesh007.github.io/srtpolish/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "Netflix/BBC-style QC: reading speed (CPS), 42-char line limit, max 2 lines per cue",
+        "Detects overlapping timestamps, negative/zero durations, \u003c0.83s flashes, and >7s hangs",
+        "One-click overlap auto-fixer enforcing clean 83ms (2-frame) minimum inter-cue gaps",
+        "Positive/negative millisecond time-shift sync tool",
+        "Lossless SRT ↔ WebVTT format converter with instant local file download"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "SRTPolish Pro (One-Time License)",
+          "price": "29",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What CPS reading speed and line length does SRTPolish check?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "By default SRTPolish checks 17 characters per second (CPS), 42 characters per line, maximum 2 lines per cue, minimum 0.83s duration, maximum 7.0s duration, and overlapping timestamps."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it convert SRT to WebVTT without uploading my client script?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. All parsing, overlap fixing, timestamp shifting, and SRT↔VTT conversion run 100% locally in your browser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the overlap auto-fixer work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It shifts all cues by your chosen millisecond offset and trims preceding cue end times to preserve at least an 83ms (~2 frames at 24fps) clean gap before the next cue starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standard SubRip (.srt) and WebVTT (.vtt) with comma or dot millisecond timestamps."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SRTPolish",
+          "item": "https://sksarvesh007.github.io/srtpolish/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #7c3aed; --accent-soft: #ede9fe; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">SRTPolish</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $29</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>Pass Netflix, YouTube &amp; Course-Platform Subtitle QC Without Desktop Bloat.</h1>
+      <p class="lead">SRTPolish is a 100% local Chrome extension that audits SRT and WebVTT subtitle files against Netflix and BBC reading-speed rules (CPS, 42-character lines, max 2 lines, overlaps, duration bounds), fixes overlaps with configurable gaps, shifts timestamps, and converts SRT ↔ VTT.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock SRTPolish Pro ($29 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>Netflix/BBC-style QC: reading speed (CPS), 42-char line limit, max 2 lines per cue</li>
+<li>Detects overlapping timestamps, negative/zero durations, &lt;0.83s flashes, and &gt;7s hangs</li>
+<li>One-click overlap auto-fixer enforcing clean 83ms (2-frame) minimum inter-cue gaps</li>
+<li>Positive/negative millisecond time-shift sync tool</li>
+<li>Lossless SRT ↔ WebVTT format converter with instant local file download</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">Freelance video editors, subtitlers, and localization agencies</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">YouTube channels, podcast clippers, and SaaS demo producers</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Online course creators shipping accessible captions in SRT &amp; WebVTT</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>SRTPolish ($29 LTD)</th><th>Cloud Caption SaaS ($29–$79/mo)</th><th>Manual Editor</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$29 one-time (Dodo MoR)</td><td>$348–$948/year</td><td>Free (slow)</td></tr>
+<tr><td><strong>Netflix/BBC CPS &amp; 42-char QC</strong></td><td>Instant</td><td>Often hidden</td><td>Manual math</td></tr>
+<tr><td><strong>Auto-fix overlaps + 83ms gap</strong></td><td>1 click</td><td>Limited</td><td>Tedious</td></tr>
+<tr><td><strong>SRT ↔ WebVTT export</strong></td><td>Included</td><td>Watermarked/capped</td><td>Separate tool</td></tr>
+<tr><td><strong>Zero-upload privacy</strong></td><td>100% local</td><td>Uploaded to cloud</td><td>Local</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>Global Streaming &amp; Localization</h3><p>Enforces common international reading-speed (17 CPS) and 42-character line conventions used across OTT and YouTube localization.</p></div>
+<div class="card"><h3>EU &amp; US Accessibility Compliance</h3><p>Helps teams ship clean, readable closed captions supporting WCAG 1.2.2, EAA, and ADA video requirements.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $29 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>Full unlimited SRT &amp; WebVTT QC inspection (CPS, line length, overlaps, durations) forever.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$29</div>
+          <p>$29 one-time (Dodo Payments): One-click overlap auto-fix, millisecond time-shift, and clean SRT/WebVTT file export.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>What CPS reading speed and line length does SRTPolish check?</summary><p>By default SRTPolish checks 17 characters per second (CPS), 42 characters per line, maximum 2 lines per cue, minimum 0.83s duration, maximum 7.0s duration, and overlapping timestamps.</p></details>
+<details><summary>Can it convert SRT to WebVTT without uploading my client script?</summary><p>Yes. All parsing, overlap fixing, timestamp shifting, and SRT↔VTT conversion run 100% locally in your browser.</p></details>
+<details><summary>How does the overlap auto-fixer work?</summary><p>It shifts all cues by your chosen millisecond offset and trims preceding cue end times to preserve at least an 83ms (~2 frames at 24fps) clean gap before the next cue starts.</p></details>
+<details><summary>What formats are supported?</summary><p>Standard SubRip (.srt) and WebVTT (.vtt) with comma or dot millisecond timestamps.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 SRTPolish · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

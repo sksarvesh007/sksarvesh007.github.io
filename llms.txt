@@ -1,0 +1,14 @@
+# Sarvesh Chrome Extensions Studio
+
+> Portfolio of 10 ultra-niche, 100% local, zero-cloud B2B Chrome & Firefox MV3 extensions with one-time pricing via Dodo Payments.
+
+- **A11yBrief** ($49 one-time): 100% local WCAG 2.2 AA & EAA accessibility auditor with tab-order overlay, diffs, and white-label client PDF/HTML reports. (https://sksarvesh007.github.io/a11ybrief/)
+- **ProofZip** ($49 one-time): 100% local tamper-evident web capture: PNG, DOM HTML, SHA-256 manifest, hash-chained case log & offline drag-drop VERIFY.html. (https://sksarvesh007.github.io/proofzip/)
+- **ClaimLint** ($69 one-time): 100% local patent claim proofreader: antecedent basis, claim tree, 112(b) lint, USPTO excess fees & 37 CFR 1.121(c) markup. (https://sksarvesh007.github.io/claimlint/)
+- **GPSRGuard** ($39 one-time): 100% local EU GPSR Article 19 compliance checker for Shopify, Etsy & Amazon EU listings + operator block generator. (https://sksarvesh007.github.io/gpsrguard/)
+- **EmailPreflight** ($39 one-time): 100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags & spam words. (https://sksarvesh007.github.io/emailpreflight/)
+- **SRTPolish** ($29 one-time): 100% local subtitle QC studio: Netflix/BBC CPS reading speed, 42-char lines, overlap auto-fix, time-shift & SRT↔VTT export. (https://sksarvesh007.github.io/srtpolish/)
+- **SchemaPatch** ($39 one-time): 100% local technical SEO auditor: validates Product/FAQ/Article JSON-LD rich results, hreflang BCP-47/x-default & canonicals. (https://sksarvesh007.github.io/schemapatch/)
+- **SVGScrub** ($29 one-time): 100% local SVG extractor, XSS sanitizer, currentColor optimizer & React TSX / CSS data-URI converter. (https://sksarvesh007.github.io/svgscrub/)
+- **ClauseGuard** ($49 one-time): 100% local contract risk scanner for freelancers & agencies: flags uncapped liability, IP grabs, auto-renewals & redlines. (https://sksarvesh007.github.io/clauseguard/)
+- **UTMLedger** ($29 one-time): 100% local UTM linter & clean URL builder: catches uppercase/typo drift, validates landing-page links & detects GA4/Meta/GTM. (https://sksarvesh007.github.io/utmledger/)

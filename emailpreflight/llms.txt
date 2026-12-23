@@ -1,0 +1,52 @@
+# EmailPreflight
+
+> EmailPreflight is a 100% local Chrome extension for Klaviyo, Braze, and HubSpot marketers that checks HTML emails for Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt attributes, spam phrases, unsubscribe compliance, and simulated dark-mode inversion.
+
+## Quick Facts
+- Full Name: EmailPreflight: HTML Email QA Tool
+- URL: https://sksarvesh007.github.io/emailpreflight/
+- Category: Developer Tools Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $39 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Klaviyo, Braze, Customer.io, and HubSpot retention & lifecycle marketers
+- E-commerce email agencies QA-ing dozens of campaigns every week
+- HTML email developers who want fast local preflight checks without $199–$500/mo SaaS
+
+## Core Capabilities
+- Exact UTF-8 byte counter against Gmail’s 102 KB clipping threshold
+- Broken personalization merge-tag detector (unclosed Liquid/Klaviyo {{ }} and Mailchimp *|TAG|*)
+- Link QA: flags empty/#, plain http://, placeholder example.com/localhost, and missing utm_source
+- Accessibility & deliverability checks: missing img alt, missing color-scheme meta, unsubscribe check
+- Spam-trigger phrase scanner & instant local simulated Dark-Mode inversion preview
+
+## Comparison Summary
+- Price: EmailPreflight=$39 one-time (Dodo MoR) | Email on Acid ($99–$199/mo)=$99–$199/month
+- Gmail 102 KB clip meter: EmailPreflight=Included (exact UTF-8) | Email on Acid ($99–$199/mo)=Included
+- Broken merge-tag check: EmailPreflight=Included | Email on Acid ($99–$199/mo)=Partial
+- Missing UTM & HTTP link check: EmailPreflight=Included | Email on Acid ($99–$199/mo)=Included (Precheck)
+- Local Dark-Mode simulator: EmailPreflight=Included (instant) | Email on Acid ($99–$199/mo)=Cloud screenshots
+- Privacy (confidential launches): EmailPreflight=100% local | Email on Acid ($99–$199/mo)=Uploaded to cloud
+
+## FAQ
+Q: What is the cheapest Chrome extension alternative to Litmus and Email on Acid?
+A: EmailPreflight covers routine pre-send QA (Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt text, unsubscribe checks, spam phrases, and dark-mode simulation) for $39 one-time instead of $99–$500+/month.
+
+Q: Does EmailPreflight accurately measure Gmail’s 102 KB clipping limit?
+A: Yes. It uses TextEncoder UTF-8 byte length rather than character count, showing exact KB usage and remaining headroom before Gmail clips your message.
+
+Q: Which merge tag syntaxes are checked?
+A: It checks balanced {{ ... }} tags (Klaviyo, Liquid, Handlebars, Braze, HubSpot) and Mailchimp-style *|TAG|* delimiters.
+
+Q: Are actual real-device screenshots included?
+A: No — EmailPreflight intentionally runs 100% locally with zero server costs, using CSS inversion simulation for dark-mode QA. Pair it with one test send for final pixel sign-off.
+
+Q: Does it work with Klaviyo, Braze, and Mailchimp previews?
+A: Yes. Click "Inspect Preview Tab" on any HTML preview page or paste raw HTML directly.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/emailpreflight/legal.html
+- Repository: https://github.com/sksarvesh007/emailpreflight

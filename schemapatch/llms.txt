@@ -1,0 +1,49 @@
+# SchemaPatch
+
+> SchemaPatch is a 100% local Chrome extension for technical SEOs and e-commerce developers that validates JSON-LD structured data (Product, Offer, Article, FAQPage, Organization, BreadcrumbList), checks hreflang BCP-47/duplicate/x-default tags, audits canonicals, and generates clean Product JSON-LD.
+
+## Quick Facts
+- Full Name: SchemaPatch: JSON-LD & Hreflang Audit
+- URL: https://sksarvesh007.github.io/schemapatch/
+- Category: Developer Tools Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $39 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Technical SEO consultants & agencies auditing Shopify, WooCommerce & SaaS sites
+- International e-commerce teams managing multi-region hreflang matrices
+- Frontend engineers checking staging rich-result markup before release
+
+## Core Capabilities
+- Parses every <script type="application/ld+json"> including @graph arrays on live pages
+- Validates required Google Rich Result properties for Product, Offer, Article, FAQPage, Organization & BreadcrumbList
+- Audits hreflang tags for invalid BCP-47 codes, duplicate locales, and missing x-default fallback
+- Checks missing or non-self-referencing rel="canonical" tags
+- 1-click valid Product + Offer JSON-LD template generator with clean copy output
+
+## Comparison Summary
+- Price: SchemaPatch=$39 one-time (Dodo MoR) | Screaming Frog ($259/yr)=$259/year desktop
+- Works on localhost / staging: SchemaPatch=Yes (1 click) | Screaming Frog ($259/yr)=Yes
+- JSON-LD + @graph validation: SchemaPatch=Included | Screaming Frog ($259/yr)=Included
+- Hreflang BCP-47 + x-default: SchemaPatch=Included | Screaming Frog ($259/yr)=Included
+- Canonical mismatch check: SchemaPatch=Included | Screaming Frog ($259/yr)=Included
+- Instant Product JSON-LD generator: SchemaPatch=Included | Screaming Frog ($259/yr)=No
+
+## FAQ
+Q: Can SchemaPatch validate JSON-LD on private or localhost staging sites?
+A: Yes. Because it parses the active browser DOM directly, it works on localhost, password-protected Shopify themes, and staging domains that Google’s Rich Results Test cannot crawl.
+
+Q: Does it support @graph JSON-LD arrays?
+A: Yes. SchemaPatch expands @graph nodes and validates each supported @type individually.
+
+Q: Which hreflang bugs does it catch?
+A: It detects malformed BCP-47 language/region tags, duplicate hreflang declarations on the same page, and missing x-default fallback links.
+
+Q: Does it send page URLs or markup to any server?
+A: No. 100% of parsing and validation happens locally in your browser.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/schemapatch/legal.html
+- Repository: https://github.com/sksarvesh007/schemapatch

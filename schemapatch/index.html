@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SchemaPatch: JSON-LD &amp; Hreflang Audit — Local Chrome Extension</title>
+  <meta name="description" content="100% local technical SEO auditor: validates Product/FAQ/Article JSON-LD rich results, hreflang BCP-47/x-default &amp; canonicals." />
+  <meta name="keywords" content="JSON-LD validator Chrome extension, hreflang x-default checker extension, Shopify schema markup debugger, technical SEO Chrome extension staging, structured data validator local, Product rich result checker" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/schemapatch/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SchemaPatch: JSON-LD &amp; Hreflang Audit" />
+  <meta property="og:description" content="100% local technical SEO auditor: validates Product/FAQ/Article JSON-LD rich results, hreflang BCP-47/x-default &amp; canonicals." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/schemapatch/" />
+  <meta property="og:site_name" content="SchemaPatch" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SchemaPatch: JSON-LD &amp; Hreflang Audit" />
+  <meta name="twitter:description" content="100% local technical SEO auditor: validates Product/FAQ/Article JSON-LD rich results, hreflang BCP-47/x-default &amp; canonicals." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/schemapatch/#app",
+      "name": "SchemaPatch: JSON-LD & Hreflang Audit",
+      "alternateName": "SchemaPatch",
+      "description": "SchemaPatch is a 100% local Chrome extension for technical SEOs and e-commerce developers that validates JSON-LD structured data (Product, Offer, Article, FAQPage, Organization, BreadcrumbList), checks hreflang BCP-47/duplicate/x-default tags, audits canonicals, and generates clean Product JSON-LD.",
+      "url": "https://sksarvesh007.github.io/schemapatch/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "Parses every \u003cscript type=\"application/ld+json\"> including @graph arrays on live pages",
+        "Validates required Google Rich Result properties for Product, Offer, Article, FAQPage, Organization & BreadcrumbList",
+        "Audits hreflang tags for invalid BCP-47 codes, duplicate locales, and missing x-default fallback",
+        "Checks missing or non-self-referencing rel=\"canonical\" tags",
+        "1-click valid Product + Offer JSON-LD template generator with clean copy output"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "SchemaPatch Pro (One-Time License)",
+          "price": "39",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can SchemaPatch validate JSON-LD on private or localhost staging sites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Because it parses the active browser DOM directly, it works on localhost, password-protected Shopify themes, and staging domains that Google’s Rich Results Test cannot crawl."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it support @graph JSON-LD arrays?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. SchemaPatch expands @graph nodes and validates each supported @type individually."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which hreflang bugs does it catch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It detects malformed BCP-47 language/region tags, duplicate hreflang declarations on the same page, and missing x-default fallback links."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it send page URLs or markup to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. 100% of parsing and validation happens locally in your browser."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SchemaPatch",
+          "item": "https://sksarvesh007.github.io/schemapatch/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #2563eb; --accent-soft: #dbeafe; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">SchemaPatch</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $39</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>Debug Broken JSON-LD, Hreflang &amp; Canonicals on Any Storefront Without Slow Crawlers.</h1>
+      <p class="lead">SchemaPatch is a 100% local Chrome extension for technical SEOs and e-commerce developers that validates JSON-LD structured data (Product, Offer, Article, FAQPage, Organization, BreadcrumbList), checks hreflang BCP-47/duplicate/x-default tags, audits canonicals, and generates clean Product JSON-LD.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock SchemaPatch Pro ($39 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>Parses every &lt;script type=&quot;application/ld+json&quot;&gt; including @graph arrays on live pages</li>
+<li>Validates required Google Rich Result properties for Product, Offer, Article, FAQPage, Organization &amp; BreadcrumbList</li>
+<li>Audits hreflang tags for invalid BCP-47 codes, duplicate locales, and missing x-default fallback</li>
+<li>Checks missing or non-self-referencing rel=&quot;canonical&quot; tags</li>
+<li>1-click valid Product + Offer JSON-LD template generator with clean copy output</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">Technical SEO consultants &amp; agencies auditing Shopify, WooCommerce &amp; SaaS sites</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">International e-commerce teams managing multi-region hreflang matrices</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Frontend engineers checking staging rich-result markup before release</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>SchemaPatch ($39 LTD)</th><th>Screaming Frog ($259/yr)</th><th>Rich Results Test (Web)</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$39 one-time (Dodo MoR)</td><td>$259/year desktop</td><td>Free (slow URL submit)</td></tr>
+<tr><td><strong>Works on localhost / staging</strong></td><td>Yes (1 click)</td><td>Yes</td><td>No (public URLs only)</td></tr>
+<tr><td><strong>JSON-LD + @graph validation</strong></td><td>Included</td><td>Included</td><td>Included</td></tr>
+<tr><td><strong>Hreflang BCP-47 + x-default</strong></td><td>Included</td><td>Included</td><td>No</td></tr>
+<tr><td><strong>Canonical mismatch check</strong></td><td>Included</td><td>Included</td><td>Partial</td></tr>
+<tr><td><strong>Instant Product JSON-LD generator</strong></td><td>Included</td><td>No</td><td>No</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>Multi-Region / International SEO</h3><p>Purpose-built for EU/UK/US/CA/AU/IN storefronts juggling en-US, en-GB, de-DE, fr-FR, and x-default hreflang tags.</p></div>
+<div class="card"><h3>Shopify &amp; WooCommerce Markets</h3><p>Instant spot-checks directly on live product pages or password-protected preview themes.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $39 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>Unlimited on-page JSON-LD, hreflang, and canonical audits forever.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$39</div>
+          <p>$39 one-time (Dodo Payments): One-click valid Product/Offer JSON-LD generator &amp; copy workflows.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>Can SchemaPatch validate JSON-LD on private or localhost staging sites?</summary><p>Yes. Because it parses the active browser DOM directly, it works on localhost, password-protected Shopify themes, and staging domains that Google’s Rich Results Test cannot crawl.</p></details>
+<details><summary>Does it support @graph JSON-LD arrays?</summary><p>Yes. SchemaPatch expands @graph nodes and validates each supported @type individually.</p></details>
+<details><summary>Which hreflang bugs does it catch?</summary><p>It detects malformed BCP-47 language/region tags, duplicate hreflang declarations on the same page, and missing x-default fallback links.</p></details>
+<details><summary>Does it send page URLs or markup to any server?</summary><p>No. 100% of parsing and validation happens locally in your browser.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 SchemaPatch · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

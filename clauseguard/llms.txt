@@ -1,0 +1,45 @@
+# ClauseGuard
+
+> ClauseGuard is a 100% local Chrome extension for freelancers, consultants, and agencies that scans NDAs, MSAs, and contractor agreements directly in the browser—flagging uncapped liability, unilateral indemnity, background IP grabs, non-competes, Net 45/60/90 terms, and auto-renewals—with copyable negotiation counter-clauses.
+
+## Quick Facts
+- Full Name: ClauseGuard: NDA & MSA Risk Scanner
+- URL: https://sksarvesh007.github.io/clauseguard/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $49 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Freelance software engineers, designers, copywriters & independent consultants
+- Boutique dev/marketing agencies reviewing client MSAs & vendor paper
+- Solo founders checking SaaS vendor contracts & NDAs in under 30 seconds
+
+## Core Capabilities
+- Scans highlighted selections, web-based e-sign portals, or pasted NDA/MSA/SOW text 100% locally
+- Detects 8 high-impact commercial traps: unlimited liability, unilateral indemnity, background IP grabs, non-competes, auto-renewals, Net 45/60/90 payment terms, unilateral amendments, and non-solicit clauses
+- Instant 0–100 Risk Score & Low / Moderate / High Risk triage grade
+- Copy-ready, plain-English negotiation counter-clause wording for every flagged risk (Pro)
+- Zero cloud AI upload — confidential client agreements never leave your laptop
+
+## Comparison Summary
+- Price: ClauseGuard=$49 one-time (Dodo MoR) | AI Contract SaaS ($49–$199/mo)=$588–$2,388/year
+- Zero cloud upload (NDA safe): ClauseGuard=100% local regex/rules | AI Contract SaaS ($49–$199/mo)=Uploads PDF to AI server
+- Instant risk score + 8 traps: ClauseGuard=Included (<1 second) | AI Contract SaaS ($49–$199/mo)=Included
+- Copyable redline counter-clauses: ClauseGuard=Included (Pro) | AI Contract SaaS ($49–$199/mo)=Included
+- Works in DocuSign / Google Docs: ClauseGuard=Selection/paste | AI Contract SaaS ($49–$199/mo)=Manual upload
+
+## FAQ
+Q: Is ClauseGuard legal advice?
+A: No. ClauseGuard is an educational risk-triage tool that highlights common commercial red flags and offers starting-point balanced counter-clauses. Always consult a qualified attorney before signing high-value or complex contracts.
+
+Q: Why not just paste my client NDA into ChatGPT?
+A: Most client NDAs strictly prohibit sharing confidential agreements with third-party cloud services or AI models. ClauseGuard runs 100% locally in your browser with zero network calls during scanning.
+
+Q: Which contract traps does ClauseGuard flag?
+A: It checks for unlimited liability, broad unilateral indemnification, pre-existing/background IP assignment grabs, overbroad non-compete/exclusivity, automatic renewal traps, slow Net 45/60/90/120 payment terms, unilateral amendment rights, and non-solicitation clauses.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/clauseguard/legal.html
+- Repository: https://github.com/sksarvesh007/clauseguard

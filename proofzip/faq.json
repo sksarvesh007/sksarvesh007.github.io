@@ -1,0 +1,31 @@
+{
+  "name": "ProofZip",
+  "url": "https://sksarvesh007.github.io/proofzip/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "How is ProofZip different from a normal screenshot extension like GoFullPage?",
+      "a": "A regular screenshot PNG can be edited without leaving evidence. ProofZip bundles the PNG, serialized DOM HTML, visible text, links, UTC metadata, a SHA-256 manifest, and an offline VERIFY.html file so recipients can cryptographically confirm nothing changed after capture."
+    },
+    {
+      "q": "Is ProofZip a court-certified affidavit or notarization service?",
+      "a": "No, and we state that clearly. ProofZip produces a local cryptographic SHA-256 technical preservation record relative to capture time. For formal litigation requiring third-party trusted timestamps, pair ProofZip archives with an RFC 3161 TSA or witness declaration."
+    },
+    {
+      "q": "Does ProofZip upload my screenshots or URLs to any server?",
+      "a": "Never. All capture, hashing, ZIP sealing, and verification happen locally inside your browser using the Web Crypto API. The only optional network request is Dodo Payments license validation."
+    },
+    {
+      "q": "How does the offline VERIFY.html file work?",
+      "a": "Extract the .zip and double-click VERIFY.html in any modern browser—even completely offline. Drop the extracted files onto the page and VERIFY.html recomputes SHA-256 hashes locally, showing green VERIFIED or red MISMATCH badges."
+    },
+    {
+      "q": "Who is the best buyer for ProofZip?",
+      "a": "Boutique law firms, paralegals, HR investigators, IP/DMCA enforcement agents, e-commerce sellers fighting chargebacks, landlords, journalists, and OSINT analysts who need tamper-evident captures without paying $99–$195/month."
+    },
+    {
+      "q": "Is there a free plan?",
+      "a": "Yes. Free includes 3 sealed .zip evidence exports every month (resets automatically each UTC month) with the full SHA-256 manifest and offline verifier."
+    }
+  ]
+}

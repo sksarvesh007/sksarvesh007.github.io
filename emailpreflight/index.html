@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EmailPreflight: HTML Email QA Tool — Local Chrome Extension</title>
+  <meta name="description" content="100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags &amp; spam words." />
+  <meta name="keywords" content="Gmail 102KB clip checker Chrome extension, Litmus alternative one time payment, Email on Acid alternative Klaviyo, HTML email QA preflight extension, Klaviyo broken merge tag checker, email dark mode preview Chrome extension" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/emailpreflight/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="EmailPreflight: HTML Email QA Tool" />
+  <meta property="og:description" content="100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags &amp; spam words." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/emailpreflight/" />
+  <meta property="og:site_name" content="EmailPreflight" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EmailPreflight: HTML Email QA Tool" />
+  <meta name="twitter:description" content="100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags &amp; spam words." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/emailpreflight/#app",
+      "name": "EmailPreflight: HTML Email QA Tool",
+      "alternateName": "EmailPreflight",
+      "description": "EmailPreflight is a 100% local Chrome extension for Klaviyo, Braze, and HubSpot marketers that checks HTML emails for Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt attributes, spam phrases, unsubscribe compliance, and simulated dark-mode inversion.",
+      "url": "https://sksarvesh007.github.io/emailpreflight/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "Exact UTF-8 byte counter against Gmail’s 102 KB clipping threshold",
+        "Broken personalization merge-tag detector (unclosed Liquid/Klaviyo {{ }} and Mailchimp *|TAG|*)",
+        "Link QA: flags empty/#, plain http://, placeholder example.com/localhost, and missing utm_source",
+        "Accessibility & deliverability checks: missing img alt, missing color-scheme meta, unsubscribe check",
+        "Spam-trigger phrase scanner & instant local simulated Dark-Mode inversion preview"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "EmailPreflight Pro (One-Time License)",
+          "price": "39",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the cheapest Chrome extension alternative to Litmus and Email on Acid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "EmailPreflight covers routine pre-send QA (Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt text, unsubscribe checks, spam phrases, and dark-mode simulation) for $39 one-time instead of $99–$500+/month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does EmailPreflight accurately measure Gmail’s 102 KB clipping limit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It uses TextEncoder UTF-8 byte length rather than character count, showing exact KB usage and remaining headroom before Gmail clips your message."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which merge tag syntaxes are checked?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It checks balanced {{ ... }} tags (Klaviyo, Liquid, Handlebars, Braze, HubSpot) and Mailchimp-style *|TAG|* delimiters."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are actual real-device screenshots included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No — EmailPreflight intentionally runs 100% locally with zero server costs, using CSS inversion simulation for dark-mode QA. Pair it with one test send for final pixel sign-off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Klaviyo, Braze, and Mailchimp previews?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Click \"Inspect Preview Tab\" on any HTML preview page or paste raw HTML directly."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "EmailPreflight",
+          "item": "https://sksarvesh007.github.io/emailpreflight/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #e11d48; --accent-soft: #ffe4e6; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">EmailPreflight</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $39</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>Catch Gmail Clipping &amp; Broken {{ Merge Tags }} Before You Hit Send to 100,000 Subscribers.</h1>
+      <p class="lead">EmailPreflight is a 100% local Chrome extension for Klaviyo, Braze, and HubSpot marketers that checks HTML emails for Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt attributes, spam phrases, unsubscribe compliance, and simulated dark-mode inversion.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock EmailPreflight Pro ($39 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>Exact UTF-8 byte counter against Gmail’s 102 KB clipping threshold</li>
+<li>Broken personalization merge-tag detector (unclosed Liquid/Klaviyo {{ }} and Mailchimp *|TAG|*)</li>
+<li>Link QA: flags empty/#, plain http://, placeholder example.com/localhost, and missing utm_source</li>
+<li>Accessibility &amp; deliverability checks: missing img alt, missing color-scheme meta, unsubscribe check</li>
+<li>Spam-trigger phrase scanner &amp; instant local simulated Dark-Mode inversion preview</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">Klaviyo, Braze, Customer.io, and HubSpot retention &amp; lifecycle marketers</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">E-commerce email agencies QA-ing dozens of campaigns every week</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">HTML email developers who want fast local preflight checks without $199–$500/mo SaaS</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>EmailPreflight ($39 LTD)</th><th>Email on Acid ($99–$199/mo)</th><th>Litmus ($500+/mo)</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$39 one-time (Dodo MoR)</td><td>$99–$199/month</td><td>Enterprise (~$500+/mo)</td></tr>
+<tr><td><strong>Gmail 102 KB clip meter</strong></td><td>Included (exact UTF-8)</td><td>Included</td><td>Included</td></tr>
+<tr><td><strong>Broken merge-tag check</strong></td><td>Included</td><td>Partial</td><td>Partial</td></tr>
+<tr><td><strong>Missing UTM &amp; HTTP link check</strong></td><td>Included</td><td>Included (Precheck)</td><td>Included</td></tr>
+<tr><td><strong>Local Dark-Mode simulator</strong></td><td>Included (instant)</td><td>Cloud screenshots</td><td>Cloud screenshots</td></tr>
+<tr><td><strong>Privacy (confidential launches)</strong></td><td>100% local</td><td>Uploaded to cloud</td><td>Uploaded to cloud</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>United States (CAN-SPAM / Gmail-Yahoo)</h3><p>Enforces visible unsubscribe/preferences checks and keeps HTML under Gmail’s 102 KB clip threshold.</p></div>
+<div class="card"><h3>European Union &amp; UK (GDPR / PECR)</h3><p>Zero third-party email upload ensures confidential subscriber campaign drafts stay inside your browser.</p></div>
+<div class="card"><h3>Global E-Commerce Teams</h3><p>Flags missing utm_source links so GA4 revenue attribution stays clean across all regions.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $39 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>Full local QA check (102 KB clip, links, UTMs, merge tags, spam words, unsubscribe) forever.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$39</div>
+          <p>$39 one-time (Dodo Payments): Unlimited preview workflows and dark-mode preflight studio across every ESP.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>What is the cheapest Chrome extension alternative to Litmus and Email on Acid?</summary><p>EmailPreflight covers routine pre-send QA (Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt text, unsubscribe checks, spam phrases, and dark-mode simulation) for $39 one-time instead of $99–$500+/month.</p></details>
+<details><summary>Does EmailPreflight accurately measure Gmail’s 102 KB clipping limit?</summary><p>Yes. It uses TextEncoder UTF-8 byte length rather than character count, showing exact KB usage and remaining headroom before Gmail clips your message.</p></details>
+<details><summary>Which merge tag syntaxes are checked?</summary><p>It checks balanced {{ ... }} tags (Klaviyo, Liquid, Handlebars, Braze, HubSpot) and Mailchimp-style *|TAG|* delimiters.</p></details>
+<details><summary>Are actual real-device screenshots included?</summary><p>No — EmailPreflight intentionally runs 100% locally with zero server costs, using CSS inversion simulation for dark-mode QA. Pair it with one test send for final pixel sign-off.</p></details>
+<details><summary>Does it work with Klaviyo, Braze, and Mailchimp previews?</summary><p>Yes. Click &quot;Inspect Preview Tab&quot; on any HTML preview page or paste raw HTML directly.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 EmailPreflight · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

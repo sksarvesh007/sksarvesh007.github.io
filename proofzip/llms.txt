@@ -1,0 +1,57 @@
+# ProofZip
+
+> ProofZip is a 100% local Chrome extension that seals web pages into tamper-evident .zip evidence bundles containing a PNG screenshot, DOM HTML, UTC metadata, SHA-256 manifest, hash-chained case log, and an offline VERIFY.html file.
+
+## Quick Facts
+- Full Name: ProofZip: Web Evidence & SHA-256 Capture
+- URL: https://sksarvesh007.github.io/proofzip/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $49 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- IP, DMCA, and brand-protection teams capturing counterfeit or infringing listings
+- E-commerce merchants defending Stripe/PayPal/card chargeback disputes
+- HR, compliance, and trust-and-safety teams preserving policy or conduct records
+- Paralegals, journalists, landlords, and OSINT investigators archiving volatile pages
+
+## Core Capabilities
+- Captures PNG screenshot, serialized DOM HTML, visible text transcript, links/images JSON, and UTC metadata
+- Native Web Crypto API SHA-256 digest generated for every artifact + canonical Bundle Root Hash
+- Hash-chained Case/Matter logs linking each capture to the previous bundle hash for tamper detection
+- Self-contained offline VERIFY.html inside every .zip — anyone can verify integrity with zero internet
+- Printable Certificate of Web Capture Integrity (CERTIFICATE.html) & Chain-of-Custody CSV register
+- 100% zero-cloud architecture — sensitive investigations never touch third-party servers
+
+## Comparison Summary
+- Price: ProofZip=$49 one-time (Dodo MoR) | Page Vault ($99–$195/mo)=~$99–$195/mo or $199/job
+- PNG + DOM HTML + Text + Links: ProofZip=Included (.zip) | Page Vault ($99–$195/mo)=Yes (cloud vault)
+- SHA-256 manifest + Root Hash: ProofZip=Included | Page Vault ($99–$195/mo)=Yes
+- Offline drag-drop VERIFY.html: ProofZip=Included | Page Vault ($99–$195/mo)=No (proprietary vault)
+- Hash-chained Case Log: ProofZip=Included | Page Vault ($99–$195/mo)=Platform-dependent
+- Privacy / Data Location: ProofZip=100% local on your machine | Page Vault ($99–$195/mo)=Third-party cloud storage
+
+## FAQ
+Q: How is ProofZip different from a normal screenshot extension like GoFullPage?
+A: A regular screenshot PNG can be edited without leaving evidence. ProofZip bundles the PNG, serialized DOM HTML, visible text, links, UTC metadata, a SHA-256 manifest, and an offline VERIFY.html file so recipients can cryptographically confirm nothing changed after capture.
+
+Q: Is ProofZip a court-certified affidavit or notarization service?
+A: No, and we state that clearly. ProofZip produces a local cryptographic SHA-256 technical preservation record relative to capture time. For formal litigation requiring third-party trusted timestamps, pair ProofZip archives with an RFC 3161 TSA or witness declaration.
+
+Q: Does ProofZip upload my screenshots or URLs to any server?
+A: Never. All capture, hashing, ZIP sealing, and verification happen locally inside your browser using the Web Crypto API. The only optional network request is Dodo Payments license validation.
+
+Q: How does the offline VERIFY.html file work?
+A: Extract the .zip and double-click VERIFY.html in any modern browser—even completely offline. Drop the extracted files onto the page and VERIFY.html recomputes SHA-256 hashes locally, showing green VERIFIED or red MISMATCH badges.
+
+Q: Who is the best buyer for ProofZip?
+A: Boutique law firms, paralegals, HR investigators, IP/DMCA enforcement agents, e-commerce sellers fighting chargebacks, landlords, journalists, and OSINT analysts who need tamper-evident captures without paying $99–$195/month.
+
+Q: Is there a free plan?
+A: Yes. Free includes 3 sealed .zip evidence exports every month (resets automatically each UTC month) with the full SHA-256 manifest and offline verifier.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/proofzip/legal.html
+- Repository: https://github.com/sksarvesh007/proofzip

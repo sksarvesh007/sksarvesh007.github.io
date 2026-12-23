@@ -1,0 +1,46 @@
+# SVGScrub
+
+> SVGScrub is a 100% local Chrome extension that extracts inline SVGs from any web page, strips XSS vectors (<script>, inline on* handlers, javascript: URIs, <foreignObject>, XML/metadata bloat), converts fills/strokes to currentColor, and exports typed React TSX components or CSS data-URIs.
+
+## Quick Facts
+- Full Name: SVGScrub: SVG Sanitizer & React TSX
+- URL: https://sksarvesh007.github.io/svgscrub/
+- Category: Developer Tools Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $29 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- React, Next.js, Tailwind & design-system frontend engineers
+- UI/UX engineers cleaning messy Figma/Illustrator SVG exports
+- Security-conscious developers sanitizing user-facing SVG assets
+
+## Core Capabilities
+- 1-click extraction of up to 40 inline SVGs directly from any active web page
+- Security sanitization: strips <script>, <foreignObject>, inline on* event handlers, and javascript: URIs
+- Byte optimizer: removes XML declarations, DOCTYPE, HTML comments, <metadata>, and redundant whitespace
+- Optional automatic fill/stroke → currentColor conversion for dark/light theme icons
+- Typed React TSX component exporter (camelCase JSX attributes + SVGProps<SVGSVGElement>) & CSS data-URI generator
+
+## Comparison Summary
+- Price: SVGScrub=$29 one-time (Dodo MoR) | Online SVG Converters (Free)=Free (ad-heavy / uploads)
+- Extract SVGs straight from page: SVGScrub=Yes (1 click) | Online SVG Converters (Free)=No
+- XSS sanitization report: SVGScrub=Included | Online SVG Converters (Free)=Rare
+- currentColor toggle: SVGScrub=1 checkbox | Online SVG Converters (Free)=Manual edit
+- Typed React TSX + CSS data-URI: SVGScrub=Included | Online SVG Converters (Free)=Often untyped JS
+- Privacy: SVGScrub=100% local | Online SVG Converters (Free)=Uploads SVG to server
+
+## FAQ
+Q: Which XSS vectors does SVGScrub remove?
+A: SVGScrub strips <script> tags, <foreignObject> elements, inline on* event handler attributes (like onclick/onload), and javascript: URI strings, while listing every stripped category.
+
+Q: Does the React TSX export include TypeScript props?
+A: Yes. It outputs a named functional component typed with SVGProps<SVGSVGElement>, spreading {...props} onto the root <svg>, with camelCased JSX attributes such as strokeWidth, fillRule, and clipPath.
+
+Q: Why use SVGScrub instead of free online SVGOMG clones?
+A: It extracts SVGs directly from the page you are inspecting, combines sanitization + currentColor + React TSX + CSS data-URI in one toolbar popup, and processes proprietary icons 100% locally with zero ads or uploads.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/svgscrub/legal.html
+- Repository: https://github.com/sksarvesh007/svgscrub

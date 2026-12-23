@@ -1,0 +1,19 @@
+{
+  "name": "SVGScrub",
+  "url": "https://sksarvesh007.github.io/svgscrub/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "Which XSS vectors does SVGScrub remove?",
+      "a": "SVGScrub strips <script> tags, <foreignObject> elements, inline on* event handler attributes (like onclick/onload), and javascript: URI strings, while listing every stripped category."
+    },
+    {
+      "q": "Does the React TSX export include TypeScript props?",
+      "a": "Yes. It outputs a named functional component typed with SVGProps<SVGSVGElement>, spreading {...props} onto the root <svg>, with camelCased JSX attributes such as strokeWidth, fillRule, and clipPath."
+    },
+    {
+      "q": "Why use SVGScrub instead of free online SVGOMG clones?",
+      "a": "It extracts SVGs directly from the page you are inspecting, combines sanitization + currentColor + React TSX + CSS data-URI in one toolbar popup, and processes proprietary icons 100% locally with zero ads or uploads."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# GPSRGuard
+
+> GPSRGuard is a 100% local Chrome extension that audits Shopify, Etsy, and Amazon EU product pages against the 6 EU GPSR Article 19 mandatory disclosures, flags ECGT greenwashing phrases, and generates platform-ready compliance blocks.
+
+## Quick Facts
+- Full Name: GPSRGuard: EU GPSR Listing Checker
+- URL: https://sksarvesh007.github.io/gpsrguard/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $39 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Shopify, Etsy, and Amazon EU sellers shipping consumer goods into the EU & Northern Ireland
+- Print-on-demand, handmade, toy, apparel, and electronics micro-brands
+- E-commerce virtual assistants and catalog agencies managing multi-SKU EU compliance
+
+## Core Capabilities
+- Audits all 6 EU GPSR Article 19 items: Manufacturer name, postal address, email, EU RP, SKU/batch ID, and safety warnings
+- Flags risky EU ECGT greenwashing phrases ("100% eco-friendly", "climate neutral", "carbon neutral", "biodegradable")
+- Generates clean, ready-to-paste operator blocks for Shopify HTML, Etsy text, and Amazon EU (≤500-char bullet)
+- Saves operator profiles locally in Chrome storage so you never re-type EU RP details
+- Works on live listings and pasted pre-publish drafts — zero external data collection
+
+## Comparison Summary
+- Price: GPSRGuard=$39 one-time (Dodo MoR) | Shopify GPSR Apps ($20–$49/mo)=$240–$588/year recurring
+- Works on Shopify + Etsy + Amazon: GPSRGuard=Yes (all 3) | Shopify GPSR Apps ($20–$49/mo)=Single platform only
+- Checks live pages & drafts: GPSRGuard=Included | Shopify GPSR Apps ($20–$49/mo)=Store backend only
+- ECGT greenwashing term scanner: GPSRGuard=Included | Shopify GPSR Apps ($20–$49/mo)=Rarely included
+- Amazon ≤500-char block generator: GPSRGuard=Included | Shopify GPSR Apps ($20–$49/mo)=No
+
+## FAQ
+Q: What does EU GPSR Article 19 require on online product listings?
+A: Distance-sales listings must clearly display the manufacturer name, registered postal address, electronic contact (email/URL), EU Responsible Person details (for non-EU manufacturers), traceable product identifier (model/batch/SKU), and applicable safety warnings.
+
+Q: Does GPSRGuard work on Shopify, Etsy, and Amazon EU?
+A: Yes. Scan any live product page via activeTab or paste draft copy, and generate formatted disclosure blocks tailored to Shopify HTML, Etsy descriptions, and Amazon EU bullets (enforcing the 500-character limit).
+
+Q: Is GPSRGuard legal advice?
+A: No. GPSRGuard is an automated pre-flight checklist and disclosure formatter to speed up catalog QA. Confirm category-specific requirements (e.g., toys EN 71, CE, cosmetics) with your compliance advisor or EU RP.
+
+Q: Does it flag ECGT greenwashing phrases?
+A: Yes. It detects unsubstantiated terms like "100% eco-friendly", "climate neutral", "carbon neutral", "zero emissions", and "biodegradable" so you can substantiate or rewrite claims before publishing.
+
+Q: Why pay one-time instead of a monthly Shopify app?
+A: If you sell across Etsy, Amazon EU, and Shopify—or audit client stores as a freelancer—a single $39 local extension avoids $240–$588/year in recurring single-platform app fees.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/gpsrguard/legal.html
+- Repository: https://github.com/sksarvesh007/gpsrguard

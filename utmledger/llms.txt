@@ -1,0 +1,45 @@
+# UTMLedger
+
+> UTMLedger is a 100% local Chrome extension for performance marketers and GA4 agencies that audits landing-page and pasted campaign URLs for missing UTM parameters, uppercase/space drift, and cross-link casing inconsistencies, detects installed GA4/GTM/Meta/LinkedIn/TikTok/Klaviyo pixels, and builds normalized UTM URLs.
+
+## Quick Facts
+- Full Name: UTMLedger: GA4 & Meta UTM Auditor
+- URL: https://sksarvesh007.github.io/utmledger/
+- Category: Productivity Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $29 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Paid social & paid search buyers launching Meta, Google, TikTok & LinkedIn campaigns
+- GA4 / analytics agencies enforcing clean client UTM taxonomy
+- Growth marketers QA-ing landing pages and pixel firing before turning on ad spend
+
+## Core Capabilities
+- Audits active landing-page links or pasted campaign URL sheets in 1 click
+- Flags missing required utm_source/utm_medium/utm_campaign, uppercase letters, spaces & casing drift across URLs
+- Detects installed marketing tags in DOM: GA4 / gtag, GTM, Meta Pixel, LinkedIn Insight, TikTok Pixel, and Klaviyo
+- Auto-normalizing UTM URL Builder (lowercases, replaces spaces with underscores, strips invalid chars)
+- 100% local execution — zero campaign data sent to third-party trackers
+
+## Comparison Summary
+- Price: UTMLedger=$29 one-time (Dodo MoR) | UTM Governance SaaS ($49–$199/mo)=$588–$2,388/year
+- Cross-URL casing drift detection: UTMLedger=Included | UTM Governance SaaS ($49–$199/mo)=Included
+- Active page pixel detector: UTMLedger=GA4/GTM/Meta/LI/TikTok/Klaviyo | UTM Governance SaaS ($49–$199/mo)=No
+- Auto-normalizing URL builder: UTMLedger=Included | UTM Governance SaaS ($49–$199/mo)=Included
+- Privacy: UTMLedger=100% local | UTM Governance SaaS ($49–$199/mo)=Cloud database
+
+## FAQ
+Q: Why does uppercase UTM casing break GA4 reports?
+A: Google Analytics 4 treats UTM parameter values as case-sensitive. Using "Facebook" in one ad and "facebook" in another splits traffic and revenue into separate rows.
+
+Q: Which tracking pixels does UTMLedger detect?
+A: It inspects page scripts locally to detect GA4 / gtag, Google Tag Manager (GTM), Meta Pixel (fbq), LinkedIn Insight Tag, TikTok Pixel, and Klaviyo.
+
+Q: How does the UTM builder normalize inputs?
+A: It trims whitespace, lowercases everything, converts spaces into underscores, and strips special characters so every generated URL matches strict analytics taxonomy.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/utmledger/legal.html
+- Repository: https://github.com/sksarvesh007/utmledger

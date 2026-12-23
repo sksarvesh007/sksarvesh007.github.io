@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ClaimLint: Patent Antecedent Basis Tool — Local Chrome Extension</title>
+  <meta name="description" content="100% local patent claim proofreader: antecedent basis, claim tree, 112(b) lint, USPTO excess fees &amp; 37 CFR 1.121(c) markup." />
+  <meta name="keywords" content="patent antecedent basis checker Chrome extension, ClaimMaster alternative for Mac, Patent Bots local private alternative, USPTO 37 CFR 1.121(c) claim markup tool, USPTO excess claim fee calculator 2025 2026, 35 USC 112(b) claim proofreader, patent reference numeral consistency checker, Google Patents claim tree analyzer" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/claimlint/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ClaimLint: Patent Antecedent Basis Tool" />
+  <meta property="og:description" content="100% local patent claim proofreader: antecedent basis, claim tree, 112(b) lint, USPTO excess fees &amp; 37 CFR 1.121(c) markup." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/claimlint/" />
+  <meta property="og:site_name" content="ClaimLint" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ClaimLint: Patent Antecedent Basis Tool" />
+  <meta name="twitter:description" content="100% local patent claim proofreader: antecedent basis, claim tree, 112(b) lint, USPTO excess fees &amp; 37 CFR 1.121(c) markup." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/claimlint/#app",
+      "name": "ClaimLint: Patent Antecedent Basis Tool",
+      "alternateName": "ClaimLint",
+      "description": "ClaimLint is a 100% local Chrome extension for patent attorneys and agents that checks antecedent basis across dependency chains, visualizes claim trees, catches 35 U.S.C. § 112(b)/(e) errors, estimates 2025/2026 USPTO excess claim fees, and formats 37 CFR § 1.121(c) claim amendments.",
+      "url": "https://sksarvesh007.github.io/claimlint/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "Local antecedent basis checker inheriting introduced terms across entire parent dependency chains",
+        "Interactive Claim Dependency Tree & Reference Numeral Consistency checker (37 CFR § 1.84(p))",
+        "35 U.S.C. § 112(b)/(e) & MPEP linter: multi-dep-on-multi-dep, duplicate #, statutory class shift, relative terms, single-sentence & period checks",
+        "Verified 2025/2026 USPTO Excess Claim Fee Calculator: Large ($600/$200/$925), Small ($240/$80/$370), Micro ($120/$40/$185) + multi-dep expansion",
+        "Exact 37 CFR § 1.121(c) amendment markup diff: \u003cu>insertions\u003c/u>, \u003cdel>deletions &gt;5 chars\u003c/del>, [[deletions &le;5 chars]], auto status markers",
+        "1-click claim importer for Google Patents, page claim sections, or Google Docs/Word Online selections",
+        "Custom firm dictionary to suppress domain-specific acronyms & terminology"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "ClaimLint Pro (One-Time License)",
+          "price": "69",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there a ClaimMaster alternative that works on Mac and Google Docs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ClaimLint runs inside Chrome and Firefox on macOS, Windows, Linux, and ChromeOS, analyzing pasted claims from Google Docs or Word Online as well as 1-click imports from Google Patents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do unfiled patent claims leave my computer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Every parse, antecedent-basis trace, dependency check, fee estimate, and 37 CFR § 1.121(c) diff executes 100% locally in your browser with zero cloud uploads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ClaimLint implement the real 37 CFR § 1.121(c) double-bracket rule?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Insertions are underlined (\u003cu>), deletions longer than 5 non-whitespace characters use strikethrough (\u003cdel>), and deletions of 5 characters or fewer are automatically wrapped in double brackets ([[...]])."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the USPTO excess claim fees updated for 2025/2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ClaimLint uses the USPTO fee schedule effective January 19, 2025: independent >3 ($600/$240/$120), total >20 ($200/$80/$40), and multiple dependent claim surcharge ($925/$370/$185) for Large, Small, and Micro entities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it catch a multiple dependent claim depending on another multiple dependent claim?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ClaimLint explicitly flags that prohibited chain as an error under 35 U.S.C. § 112(e) / MPEP § 608.01(n)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does pricing work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free lets you use the dependency tree, fee preview, and audit claims 1–5 forever. A single $69 one-time license via Dodo Payments unlocks unlimited claims, exports, markup sheets, and custom firm dictionary."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ClaimLint",
+          "item": "https://sksarvesh007.github.io/claimlint/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #d97706; --accent-soft: #fef3c7; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">ClaimLint</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $69</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>ClaimMaster Power on Mac, Windows &amp; Google Docs — Without Uploading Unfiled Claims.</h1>
+      <p class="lead">ClaimLint is a 100% local Chrome extension for patent attorneys and agents that checks antecedent basis across dependency chains, visualizes claim trees, catches 35 U.S.C. § 112(b)/(e) errors, estimates 2025/2026 USPTO excess claim fees, and formats 37 CFR § 1.121(c) claim amendments.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock ClaimLint Pro ($69 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>Local antecedent basis checker inheriting introduced terms across entire parent dependency chains</li>
+<li>Interactive Claim Dependency Tree &amp; Reference Numeral Consistency checker (37 CFR § 1.84(p))</li>
+<li>35 U.S.C. § 112(b)/(e) &amp; MPEP linter: multi-dep-on-multi-dep, duplicate #, statutory class shift, relative terms, single-sentence &amp; period checks</li>
+<li>Verified 2025/2026 USPTO Excess Claim Fee Calculator: Large ($600/$200/$925), Small ($240/$80/$370), Micro ($120/$40/$185) + multi-dep expansion</li>
+<li>Exact 37 CFR § 1.121(c) amendment markup diff: &lt;u&gt;insertions&lt;/u&gt;, &lt;del&gt;deletions &amp;gt;5 chars&lt;/del&gt;, [[deletions &amp;le;5 chars]], auto status markers</li>
+<li>1-click claim importer for Google Patents, page claim sections, or Google Docs/Word Online selections</li>
+<li>Custom firm dictionary to suppress domain-specific acronyms &amp; terminology</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">Mac-using patent attorneys &amp; agents locked out of Windows-only Word add-ins</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Boutique IP law firms wary of uploading unfiled applications to cloud AI tools</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">IP paralegals formatting 37 CFR § 1.121(c) amendment markups &amp; checking fees</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Solo inventors and R&amp;D counsel drafting provisional or non-provisional claims</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>ClaimLint ($69 LTD)</th><th>ClaimMaster ($24–$90/mo)</th><th>Patent Bots ($59/mo)</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$69 one-time (Dodo MoR)</td><td>$24–$90/user/month</td><td>$59/user/month or firm plan</td></tr>
+<tr><td><strong>Runs on macOS &amp; Linux</strong></td><td>Yes (Chrome/Firefox)</td><td>No (Windows Word only)</td><td>Yes (web)</td></tr>
+<tr><td><strong>Unfiled claims stay 100% local</strong></td><td>Yes (zero cloud)</td><td>Yes (desktop)</td><td>No (cloud processing)</td></tr>
+<tr><td><strong>Antecedent basis across parents</strong></td><td>Included</td><td>Included</td><td>Included</td></tr>
+<tr><td><strong>37 CFR § 1.121(c) [[≤5]] markup</strong></td><td>Included</td><td>Higher tiers</td><td>Limited</td></tr>
+<tr><td><strong>2025/2026 USPTO excess claim fees</strong></td><td>Included (L/S/M)</td><td>Included</td><td>Separate tool</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>United States (USPTO)</h3><p>Aligned with 35 U.S.C. § 112(b)/(d)/(e), 37 CFR § 1.121(c) claim markup, 37 CFR § 1.75(c) multiple-dependent fee expansion, and the January 19, 2025 USPTO fee schedule.</p></div>
+<div class="card"><h3>Europe (EPO) &amp; UK (UKIPO)</h3><p>Reference numeral consistency, dependency tree visualization, and antecedent basis linting transfer cleanly to EPC and UK patent drafting.</p></div>
+<div class="card"><h3>India (IPO) &amp; Global PCT</h3><p>Supports independent/dependent claim sanity checks, duplicate numbering checks, and zero-cloud client confidentiality.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $69 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>Claim dependency tree, word counts, USPTO excess fee preview, and full proofread checks on claims 1–5 forever.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$69</div>
+          <p>$69 one-time (Dodo Payments): Unlimited claim count, full antecedent basis &amp; § 112(b) audit, 37 CFR § 1.121(c) HTML amendment export, CSV/HTML proofread reports, and custom firm dictionary.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>Is there a ClaimMaster alternative that works on Mac and Google Docs?</summary><p>Yes. ClaimLint runs inside Chrome and Firefox on macOS, Windows, Linux, and ChromeOS, analyzing pasted claims from Google Docs or Word Online as well as 1-click imports from Google Patents.</p></details>
+<details><summary>Do unfiled patent claims leave my computer?</summary><p>No. Every parse, antecedent-basis trace, dependency check, fee estimate, and 37 CFR § 1.121(c) diff executes 100% locally in your browser with zero cloud uploads.</p></details>
+<details><summary>Does ClaimLint implement the real 37 CFR § 1.121(c) double-bracket rule?</summary><p>Yes. Insertions are underlined (&lt;u&gt;), deletions longer than 5 non-whitespace characters use strikethrough (&lt;del&gt;), and deletions of 5 characters or fewer are automatically wrapped in double brackets ([[...]]).</p></details>
+<details><summary>Are the USPTO excess claim fees updated for 2025/2026?</summary><p>Yes. ClaimLint uses the USPTO fee schedule effective January 19, 2025: independent &gt;3 ($600/$240/$120), total &gt;20 ($200/$80/$40), and multiple dependent claim surcharge ($925/$370/$185) for Large, Small, and Micro entities.</p></details>
+<details><summary>Can it catch a multiple dependent claim depending on another multiple dependent claim?</summary><p>Yes. ClaimLint explicitly flags that prohibited chain as an error under 35 U.S.C. § 112(e) / MPEP § 608.01(n).</p></details>
+<details><summary>How does pricing work?</summary><p>Free lets you use the dependency tree, fee preview, and audit claims 1–5 forever. A single $69 one-time license via Dodo Payments unlocks unlimited claims, exports, markup sheets, and custom firm dictionary.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 ClaimLint · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

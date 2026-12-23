@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SVGScrub: SVG Sanitizer &amp; React TSX — Local Chrome Extension</title>
+  <meta name="description" content="100% local SVG extractor, XSS sanitizer, currentColor optimizer &amp; React TSX / CSS data-URI converter." />
+  <meta name="keywords" content="SVG sanitizer Chrome extension, SVG to React TSX Chrome extension, extract inline SVG from website, remove XSS from SVG tool, SVG currentColor optimizer, SVG to CSS data URI converter" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://sksarvesh007.github.io/svgscrub/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SVGScrub: SVG Sanitizer &amp; React TSX" />
+  <meta property="og:description" content="100% local SVG extractor, XSS sanitizer, currentColor optimizer &amp; React TSX / CSS data-URI converter." />
+  <meta property="og:url" content="https://sksarvesh007.github.io/svgscrub/" />
+  <meta property="og:site_name" content="SVGScrub" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SVGScrub: SVG Sanitizer &amp; React TSX" />
+  <meta name="twitter:description" content="100% local SVG extractor, XSS sanitizer, currentColor optimizer &amp; React TSX / CSS data-URI converter." />
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://sksarvesh007.github.io/#org",
+      "name": "Sarvesh Chrome Extensions Studio",
+      "url": "https://sksarvesh007.github.io"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://sksarvesh007.github.io/svgscrub/#app",
+      "name": "SVGScrub: SVG Sanitizer & React TSX",
+      "alternateName": "SVGScrub",
+      "description": "SVGScrub is a 100% local Chrome extension that extracts inline SVGs from any web page, strips XSS vectors (\u003cscript>, inline on* handlers, javascript: URIs, \u003cforeignObject>, XML/metadata bloat), converts fills/strokes to currentColor, and exports typed React TSX components or CSS data-URIs.",
+      "url": "https://sksarvesh007.github.io/svgscrub/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Chrome, Edge, Brave, Firefox (Windows, macOS, Linux, ChromeOS)",
+      "softwareVersion": "1.0.0",
+      "featureList": [
+        "1-click extraction of up to 40 inline SVGs directly from any active web page",
+        "Security sanitization: strips \u003cscript>, \u003cforeignObject>, inline on* event handlers, and javascript: URIs",
+        "Byte optimizer: removes XML declarations, DOCTYPE, HTML comments, \u003cmetadata>, and redundant whitespace",
+        "Optional automatic fill/stroke → currentColor conversion for dark/light theme icons",
+        "Typed React TSX component exporter (camelCase JSX attributes + SVGProps\u003cSVGSVGElement>) & CSS data-URI generator"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free Plan",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "name": "SVGScrub Pro (One-Time License)",
+          "price": "29",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "publisher": {
+        "@id": "https://sksarvesh007.github.io/#org"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which XSS vectors does SVGScrub remove?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SVGScrub strips \u003cscript> tags, \u003cforeignObject> elements, inline on* event handler attributes (like onclick/onload), and javascript: URI strings, while listing every stripped category."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the React TSX export include TypeScript props?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It outputs a named functional component typed with SVGProps\u003cSVGSVGElement>, spreading {...props} onto the root \u003csvg>, with camelCased JSX attributes such as strokeWidth, fillRule, and clipPath."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why use SVGScrub instead of free online SVGOMG clones?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It extracts SVGs directly from the page you are inspecting, combines sanitization + currentColor + React TSX + CSS data-URI in one toolbar popup, and processes proprietary icons 100% locally with zero ads or uploads."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Extensions Portfolio",
+          "item": "https://sksarvesh007.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SVGScrub",
+          "item": "https://sksarvesh007.github.io/svgscrub/"
+        }
+      ]
+    }
+  ]
+}</script>
+  <style>
+    :root { --accent: #0891b2; --accent-soft: #cffafe; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header { background: #fff; border-bottom: 1px solid var(--line); }
+    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
+    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
+    .hero { padding: 56px 0 40px; }
+    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
+    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
+    h3 { margin: 0 0 6px; font-size: 16px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    section { padding: 36px 0; border-top: 1px solid var(--line); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; }
+    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    tr:last-child td { border-bottom: 0; }
+    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
+    summary { font-weight: 700; cursor: pointer; }
+    details p { margin: 8px 0 0; color: var(--muted); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
+    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="./">SVGScrub</a>
+      <nav aria-label="Primary">
+        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
+        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $29</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
+      <h1>Extract, XSS-Sanitize &amp; Convert Any SVG to Typed React TSX in One Click.</h1>
+      <p class="lead">SVGScrub is a 100% local Chrome extension that extracts inline SVGs from any web page, strips XSS vectors (&lt;script&gt;, inline on* handlers, javascript: URIs, &lt;foreignObject&gt;, XML/metadata bloat), converts fills/strokes to currentColor, and exports typed React TSX components or CSS data-URIs.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Unlock SVGScrub Pro ($29 One-Time)</a>
+        <a class="btn" href="#comparison">Compare Alternatives</a>
+        <a class="btn" href="#faq">Read FAQ</a>
+      </div>
+    </div>
+
+    <section id="features">
+      <h2>Key Capabilities</h2>
+      <div class="card"><ul><li>1-click extraction of up to 40 inline SVGs directly from any active web page</li>
+<li>Security sanitization: strips &lt;script&gt;, &lt;foreignObject&gt;, inline on* event handlers, and javascript: URIs</li>
+<li>Byte optimizer: removes XML declarations, DOCTYPE, HTML comments, &lt;metadata&gt;, and redundant whitespace</li>
+<li>Optional automatic fill/stroke → currentColor conversion for dark/light theme icons</li>
+<li>Typed React TSX component exporter (camelCase JSX attributes + SVGProps&lt;SVGSVGElement&gt;) &amp; CSS data-URI generator</li></ul></div>
+    </section>
+
+    <section id="who">
+      <h2>Built Specifically For</h2>
+      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">React, Next.js, Tailwind &amp; design-system frontend engineers</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">UI/UX engineers cleaning messy Figma/Illustrator SVG exports</p></div>
+<div class="card"><p style="margin:0;font-weight:600;">Security-conscious developers sanitizing user-facing SVG assets</p></div></div>
+    </section>
+
+    <section id="comparison">
+      <h2>Honest Comparison</h2>
+      <div class="table-wrap"><table><thead><tr><th>Capability</th><th>SVGScrub ($29 LTD)</th><th>Online SVG Converters (Free)</th><th>Manual SVGO CLI</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$29 one-time (Dodo MoR)</td><td>Free (ad-heavy / uploads)</td><td>Free (CLI setup)</td></tr>
+<tr><td><strong>Extract SVGs straight from page</strong></td><td>Yes (1 click)</td><td>No</td><td>No</td></tr>
+<tr><td><strong>XSS sanitization report</strong></td><td>Included</td><td>Rare</td><td>Plugin config</td></tr>
+<tr><td><strong>currentColor toggle</strong></td><td>1 checkbox</td><td>Manual edit</td><td>Custom config</td></tr>
+<tr><td><strong>Typed React TSX + CSS data-URI</strong></td><td>Included</td><td>Often untyped JS</td><td>Extra tool</td></tr>
+<tr><td><strong>Privacy</strong></td><td>100% local</td><td>Uploads SVG to server</td><td>Local</td></tr></tbody></table></div>
+    </section>
+
+    <section id="regions">
+      <h2>Regional &amp; Regulatory Fit</h2>
+      <div class="grid"><div class="card"><h3>Global Engineering Teams</h3><p>Zero-upload local processing means proprietary brand icons and design-system assets never touch external online converters.</p></div></div>
+    </section>
+
+    <section id="how">
+      <h2>How It Works (3 Steps)</h2>
+      <div class="grid">
+        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
+        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
+        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $29 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple, One-Time Pricing</h2>
+      <div class="price-grid">
+        <div class="card">
+          <h3>Free Forever</h3>
+          <div class="price-num">$0</div>
+          <p>Unlimited SVG extraction, XSS sanitization, byte savings meter &amp; clean SVG output forever.</p>
+        </div>
+        <div class="card" style="border-color:var(--accent);border-width:2px;">
+          <h3>Pro Lifetime License</h3>
+          <div class="price-num">$29</div>
+          <p>$29 one-time (Dodo Payments): 1-click typed React TSX component &amp; CSS data-URI copy exports.</p>
+          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <details><summary>Which XSS vectors does SVGScrub remove?</summary><p>SVGScrub strips &lt;script&gt; tags, &lt;foreignObject&gt; elements, inline on* event handler attributes (like onclick/onload), and javascript: URI strings, while listing every stripped category.</p></details>
+<details><summary>Does the React TSX export include TypeScript props?</summary><p>Yes. It outputs a named functional component typed with SVGProps&lt;SVGSVGElement&gt;, spreading {...props} onto the root &lt;svg&gt;, with camelCased JSX attributes such as strokeWidth, fillRule, and clipPath.</p></details>
+<details><summary>Why use SVGScrub instead of free online SVGOMG clones?</summary><p>It extracts SVGs directly from the page you are inspecting, combines sanitization + currentColor + React TSX + CSS data-URI in one toolbar popup, and processes proprietary icons 100% locally with zero ads or uploads.</p></details>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>
+      <a href="legal.html#terms">Terms of Service</a>
+      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
+      <a href="legal.html#refund">14-Day Refund Policy</a>
+      <a href="llms.txt">llms.txt</a>
+    </p>
+    <p>&copy; 2026 SVGScrub · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+  </footer>
+</body>
+</html>

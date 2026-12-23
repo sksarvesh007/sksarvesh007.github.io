@@ -1,0 +1,23 @@
+{
+  "name": "SchemaPatch",
+  "url": "https://sksarvesh007.github.io/schemapatch/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "Can SchemaPatch validate JSON-LD on private or localhost staging sites?",
+      "a": "Yes. Because it parses the active browser DOM directly, it works on localhost, password-protected Shopify themes, and staging domains that Google’s Rich Results Test cannot crawl."
+    },
+    {
+      "q": "Does it support @graph JSON-LD arrays?",
+      "a": "Yes. SchemaPatch expands @graph nodes and validates each supported @type individually."
+    },
+    {
+      "q": "Which hreflang bugs does it catch?",
+      "a": "It detects malformed BCP-47 language/region tags, duplicate hreflang declarations on the same page, and missing x-default fallback links."
+    },
+    {
+      "q": "Does it send page URLs or markup to any server?",
+      "a": "No. 100% of parsing and validation happens locally in your browser."
+    }
+  ]
+}

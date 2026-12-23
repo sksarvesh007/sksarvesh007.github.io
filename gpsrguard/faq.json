@@ -1,0 +1,27 @@
+{
+  "name": "GPSRGuard",
+  "url": "https://sksarvesh007.github.io/gpsrguard/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "What does EU GPSR Article 19 require on online product listings?",
+      "a": "Distance-sales listings must clearly display the manufacturer name, registered postal address, electronic contact (email/URL), EU Responsible Person details (for non-EU manufacturers), traceable product identifier (model/batch/SKU), and applicable safety warnings."
+    },
+    {
+      "q": "Does GPSRGuard work on Shopify, Etsy, and Amazon EU?",
+      "a": "Yes. Scan any live product page via activeTab or paste draft copy, and generate formatted disclosure blocks tailored to Shopify HTML, Etsy descriptions, and Amazon EU bullets (enforcing the 500-character limit)."
+    },
+    {
+      "q": "Is GPSRGuard legal advice?",
+      "a": "No. GPSRGuard is an automated pre-flight checklist and disclosure formatter to speed up catalog QA. Confirm category-specific requirements (e.g., toys EN 71, CE, cosmetics) with your compliance advisor or EU RP."
+    },
+    {
+      "q": "Does it flag ECGT greenwashing phrases?",
+      "a": "Yes. It detects unsubstantiated terms like \"100% eco-friendly\", \"climate neutral\", \"carbon neutral\", \"zero emissions\", and \"biodegradable\" so you can substantiate or rewrite claims before publishing."
+    },
+    {
+      "q": "Why pay one-time instead of a monthly Shopify app?",
+      "a": "If you sell across Etsy, Amazon EU, and Shopify—or audit client stores as a freelancer—a single $39 local extension avoids $240–$588/year in recurring single-platform app fees."
+    }
+  ]
+}

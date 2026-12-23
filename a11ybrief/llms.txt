@@ -1,0 +1,58 @@
+# A11yBrief
+
+> A11yBrief is a 100% local Chrome extension that audits web pages against 24 WCAG 2.2 A/AA and EN 301 549 (European Accessibility Act) rules and exports white-label client HTML/PDF reports with zero cloud uploads.
+
+## Quick Facts
+- Full Name: A11yBrief: WCAG 2.2 & EAA Audit Report
+- URL: https://sksarvesh007.github.io/a11ybrief/
+- Category: Developer Tools Chrome & Firefox Extension (Manifest V3)
+- Pricing: Free tier forever; Pro is $49 USD one-time (no subscription)
+- Payment Processor: Dodo Payments (Merchant of Record handling global VAT/GST/sales tax)
+- Data Privacy: 100% local processing inside the user's browser; zero cloud uploads, zero telemetry
+- Permissions: activeTab, scripting, storage, downloads (no <all_urls>)
+
+## Ideal Users
+- Webflow, Shopify, and WordPress digital agencies serving EU & US clients
+- Freelance frontend developers billing for EAA / WCAG remediation projects
+- QA engineers verifying before-and-after accessibility regressions locally
+- In-house product teams needing private audits on pre-launch staging sites
+
+## Core Capabilities
+- 24-rule local WCAG 2.2 A/AA & EN 301 549 audit engine (zero remote API calls)
+- Computed color contrast checker with alpha-compositing & large-text thresholds
+- WCAG 2.2 target-size checker (24×24 CSS px minimum) & horizontal reflow check
+- On-page teal element highlight ring & visual keyboard Tab-Order numbering overlay
+- Before/After Remediation Diff showing Fixed, New, and Persisting issues + score delta
+- White-Label Report Studio: custom agency logo, accent color, client/auditor metadata & print-to-PDF
+- Formula-safe CSV export, Jira/Linear Markdown tickets & EAA Accessibility Statement HTML generator
+
+## Comparison Summary
+- Price: A11yBrief=$49 one-time (Dodo MoR) | axe DevTools Pro ($650+/yr)=$60–$65/user/month (annual)
+- White-label client HTML/PDF report: A11yBrief=Included | axe DevTools Pro ($650+/yr)=Enterprise bundle only
+- CSV / Jira Markdown export: A11yBrief=Included | axe DevTools Pro ($650+/yr)=Paid seat required
+- Before/After remediation diff: A11yBrief=Included (local) | axe DevTools Pro ($650+/yr)=Paid cloud history
+- Staging / private site privacy: A11yBrief=100% local in browser | axe DevTools Pro ($650+/yr)=Cloud sync options
+- EAA Accessibility Statement HTML: A11yBrief=Included | axe DevTools Pro ($650+/yr)=No
+
+## FAQ
+Q: What is the best one-time alternative to axe DevTools Pro for agencies?
+A: A11yBrief provides local WCAG 2.2 A/AA and EN 301 549 auditing, saved remediation diffs, CSV/Markdown ticket exports, and white-label client HTML/PDF reports for a single $49 one-time payment instead of $650–$720/year per seat.
+
+Q: Does A11yBrief map issues to the European Accessibility Act (EAA / EN 301 549)?
+A: Yes. Every one of the 24 automated rules displays its exact WCAG 2.2 criterion, conformance level (A or AA), and corresponding EN 301 549 clause number (such as 9.1.4.3 and 9.2.5.8), and includes an Accessibility Statement HTML generator.
+
+Q: Can I audit password-protected or localhost staging sites privately?
+A: Yes. A11yBrief uses only activeTab, scripting, storage, and downloads permissions with zero external servers or cloud uploads, making it safe for NDA and pre-launch client sites.
+
+Q: Does A11yBrief replace manual screen-reader testing?
+A: No. Like all automated accessibility checkers, A11yBrief catches structural, contrast, ARIA, target-size, and labeling defects automatically and explicitly recommends pairing reports with manual keyboard and assistive-technology checks.
+
+Q: How does the white-label PDF report work?
+A: Open the Report Studio, upload your agency logo (stored locally as a data URL), choose your brand accent color, fill in Client and Auditor details, and click Print / Save as PDF to produce a clean, unwatermarked client deliverable.
+
+Q: How are payments and license keys handled?
+A: Payments are processed via Dodo Payments (Merchant of Record handling global VAT/GST/sales tax). Paste the emailed license key into the Plan tab to unlock Pro features permanently.
+
+## Policies
+- Terms, Privacy & Refund: https://sksarvesh007.github.io/a11ybrief/legal.html
+- Repository: https://github.com/sksarvesh007/a11ybrief

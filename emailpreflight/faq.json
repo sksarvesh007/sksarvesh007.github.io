@@ -1,0 +1,27 @@
+{
+  "name": "EmailPreflight",
+  "url": "https://sksarvesh007.github.io/emailpreflight/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "What is the cheapest Chrome extension alternative to Litmus and Email on Acid?",
+      "a": "EmailPreflight covers routine pre-send QA (Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt text, unsubscribe checks, spam phrases, and dark-mode simulation) for $39 one-time instead of $99–$500+/month."
+    },
+    {
+      "q": "Does EmailPreflight accurately measure Gmail’s 102 KB clipping limit?",
+      "a": "Yes. It uses TextEncoder UTF-8 byte length rather than character count, showing exact KB usage and remaining headroom before Gmail clips your message."
+    },
+    {
+      "q": "Which merge tag syntaxes are checked?",
+      "a": "It checks balanced {{ ... }} tags (Klaviyo, Liquid, Handlebars, Braze, HubSpot) and Mailchimp-style *|TAG|* delimiters."
+    },
+    {
+      "q": "Are actual real-device screenshots included?",
+      "a": "No — EmailPreflight intentionally runs 100% locally with zero server costs, using CSS inversion simulation for dark-mode QA. Pair it with one test send for final pixel sign-off."
+    },
+    {
+      "q": "Does it work with Klaviyo, Braze, and Mailchimp previews?",
+      "a": "Yes. Click \"Inspect Preview Tab\" on any HTML preview page or paste raw HTML directly."
+    }
+  ]
+}

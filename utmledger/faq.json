@@ -1,0 +1,19 @@
+{
+  "name": "UTMLedger",
+  "url": "https://sksarvesh007.github.io/utmledger/",
+  "updated": "2026-12-24",
+  "faqs": [
+    {
+      "q": "Why does uppercase UTM casing break GA4 reports?",
+      "a": "Google Analytics 4 treats UTM parameter values as case-sensitive. Using \"Facebook\" in one ad and \"facebook\" in another splits traffic and revenue into separate rows."
+    },
+    {
+      "q": "Which tracking pixels does UTMLedger detect?",
+      "a": "It inspects page scripts locally to detect GA4 / gtag, Google Tag Manager (GTM), Meta Pixel (fbq), LinkedIn Insight Tag, TikTok Pixel, and Klaviyo."
+    },
+    {
+      "q": "How does the UTM builder normalize inputs?",
+      "a": "It trims whitespace, lowercases everything, converts spaces into underscores, and strips special characters so every generated URL matches strict analytics taxonomy."
+    }
+  ]
+}
