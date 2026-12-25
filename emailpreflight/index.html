@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>EmailPreflight: HTML Email QA Tool — Local Chrome Extension</title>
+  <title>EmailPreflight: HTML Email QA Tool</title>
   <meta name="description" content="100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags &amp; spam words." />
   <meta name="keywords" content="Gmail 102KB clip checker Chrome extension, Litmus alternative one time payment, Email on Acid alternative Klaviyo, HTML email QA preflight extension, Klaviyo broken merge tag checker, email dark mode preview Chrome extension" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
@@ -16,6 +16,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="EmailPreflight: HTML Email QA Tool" />
   <meta name="twitter:description" content="100% local Klaviyo/Braze HTML email QA: Gmail 102KB clip check, dark-mode preview, links, UTMs, merge tags &amp; spam words." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
@@ -127,82 +130,184 @@
   ]
 }</script>
   <style>
-    :root { --accent: #e11d48; --accent-soft: #ffe4e6; --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --bg: #f8fafc; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.6; }
-    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-    header { background: #fff; border-bottom: 1px solid var(--line); }
-    .nav { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; }
-    .brand { font-weight: 800; font-size: 18px; color: var(--ink); text-decoration: none; }
-    .pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); margin-bottom: 12px; }
-    .hero { padding: 56px 0 40px; }
-    h1 { margin: 0 0 14px; font-size: clamp(28px, 4.5vw, 44px); line-height: 1.12; letter-spacing: -0.025em; }
-    h2 { margin: 0 0 14px; font-size: 24px; letter-spacing: -0.015em; }
-    h3 { margin: 0 0 6px; font-size: 16px; }
-    .lead { font-size: 17px; color: var(--muted); max-width: 740px; margin: 0 0 22px; }
-    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; font-weight: 700; text-decoration: none; font-size: 15px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
-    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-    section { padding: 36px 0; border-top: 1px solid var(--line); }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-    .card { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
-    ul { padding-left: 20px; margin: 0; }
-    li { margin-bottom: 8px; }
-    .table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
-    th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f7f7f8;
+      --ink: #09090b;
+      --ink-2: #52525b;
+      --muted: #71717a;
+      --line: rgba(9, 9, 11, 0.085);
+      --line-strong: rgba(9, 9, 11, 0.16);
+      --btn-bg: #09090b;
+      --btn-fg: #fafafa;
+      --btn-hover: #27272a;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+      --font-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, monospace;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --surface: #111113;
+        --ink: #f4f4f5;
+        --ink-2: #a1a1aa;
+        --muted: #71717a;
+        --line: rgba(255, 255, 255, 0.085);
+        --line-strong: rgba(255, 255, 255, 0.16);
+        --btn-bg: #f4f4f5;
+        --btn-fg: #09090b;
+        --btn-hover: #e4e4e7;
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+    .brand { font-weight: 600; font-size: 15px; letter-spacing: -0.025em; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+    .brand-dot { width: 7px; height: 7px; border-radius: 999px; background: var(--ink); opacity: 0.9; }
+    .nav-links { display: flex; align-items: center; gap: 20px; }
+    .nav-link { font-size: 13.5px; color: var(--ink-2); text-decoration: none; font-weight: 500; transition: color 140ms var(--ease-out); }
+    .nav-link:hover { color: var(--ink); }
+    .hero { padding: 92px 0 72px; max-width: 720px; }
+    h1 {
+      margin: 0 0 18px;
+      font-size: clamp(34px, 5.2vw, 54px);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: -0.04em;
+      text-wrap: balance;
+    }
+    h2 {
+      margin: 0 0 24px;
+      font-size: 24px;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+    }
+    h3 { margin: 0 0 8px; font-size: 15px; font-weight: 600; letter-spacing: -0.015em; }
+    .lead { font-size: 17.5px; line-height: 1.55; color: var(--ink-2); max-width: 620px; margin: 0 0 32px; letter-spacing: -0.01em; }
+    .cta-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 500;
+      text-decoration: none;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+      border: 1px solid var(--line-strong);
+      background: transparent;
+      color: var(--ink);
+      transition: background-color 140ms var(--ease-out), border-color 140ms var(--ease-out), transform 120ms var(--ease-out);
+    }
+    .btn:hover { background: var(--surface); }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary { background: var(--btn-bg); border-color: var(--btn-bg); color: var(--btn-fg); font-weight: 500; }
+    .btn-primary:hover { background: var(--btn-hover); border-color: var(--btn-hover); }
+    .btn-sm { padding: 7px 13px; font-size: 13px; }
+    .meta-line { margin-top: 20px; font-size: 13px; color: var(--muted); }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    .feature-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px 36px; }
+    .feature-list li { padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--ink-2); line-height: 1.55; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px 32px; }
+    .cell p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.6; }
+    .who-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 28px; }
+    .who-item { font-size: 14.5px; font-weight: 500; color: var(--ink); padding: 14px 0; border-bottom: 1px solid var(--line); }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+    th, td { text-align: left; padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-size: 12.5px; font-weight: 500; color: var(--muted); border-bottom-color: var(--line-strong); }
+    td { color: var(--ink-2); }
+    td strong { color: var(--ink); font-weight: 500; }
     tr:last-child td { border-bottom: 0; }
-    details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; }
-    summary { font-weight: 700; cursor: pointer; }
-    details p { margin: 8px 0 0; color: var(--muted); }
-    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
-    .price-num { font-size: 38px; font-weight: 800; color: var(--accent); line-height: 1.1; margin: 8px 0; }
-    footer { padding: 28px 0 48px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
-    footer a { color: var(--accent); text-decoration: none; margin-right: 14px; }
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 28px; }
+    .step-num { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+    .step p { margin: 0; font-size: 14px; color: var(--ink-2); }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .price-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 28px; display: flex; flex-direction: column; }
+    .price-card.featured { border-color: var(--line-strong); background: var(--bg); }
+    .price-num { font-size: 40px; font-weight: 600; letter-spacing: -0.04em; line-height: 1.05; margin: 12px 0 10px; font-variant-numeric: tabular-nums; }
+    .price-card p { margin: 0 0 14px; font-size: 14px; color: var(--ink-2); }
+    .price-note { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+    details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+    details:first-of-type { border-top: 1px solid var(--line); }
+    summary { font-weight: 500; font-size: 15px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 16px; letter-spacing: -0.01em; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; font-family: var(--font-mono); font-size: 16px; color: var(--muted); flex-shrink: 0; }
+    details[open] summary::after { content: "−"; }
+    details p { margin: 12px 0 0; font-size: 14.5px; color: var(--ink-2); max-width: 720px; }
+    code { font-family: var(--font-mono); font-size: 12.5px; background: var(--surface); border: 1px solid var(--line); padding: 1px 6px; border-radius: 5px; }
+    footer { padding: 36px 0 64px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 12px; }
+    footer a { color: var(--ink-2); text-decoration: none; transition: color 140ms var(--ease-out); }
+    footer a:hover { color: var(--ink); }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; } }
+    @media (max-width: 640px) { .hero { padding: 64px 0 48px; } section { padding: 48px 0; } .nav-link { display: none; } }
   </style>
 </head>
 <body>
   <header>
     <div class="wrap nav">
-      <a class="brand" href="./">EmailPreflight</a>
-      <nav aria-label="Primary">
-        <a class="btn" href="#pricing" style="padding:7px 14px;font-size:13px;">Pricing</a>
-        <a class="btn btn-primary" href="#pricing" style="padding:7px 14px;font-size:13px;">Get Pro — $39</a>
+      <a class="brand" href="./"><span class="brand-dot" aria-hidden="true"></span>EmailPreflight</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a class="nav-link" href="#comparison">Compare</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="btn btn-primary btn-sm" href="#pricing">Get Pro — $39</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap">
     <div class="hero">
-      <span class="pill">100% Local · Zero Cloud Uploads · Chrome &amp; Firefox MV3</span>
       <h1>Catch Gmail Clipping &amp; Broken {{ Merge Tags }} Before You Hit Send to 100,000 Subscribers.</h1>
       <p class="lead">EmailPreflight is a 100% local Chrome extension for Klaviyo, Braze, and HubSpot marketers that checks HTML emails for Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt attributes, spam phrases, unsubscribe compliance, and simulated dark-mode inversion.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#pricing">Unlock EmailPreflight Pro ($39 One-Time)</a>
-        <a class="btn" href="#comparison">Compare Alternatives</a>
-        <a class="btn" href="#faq">Read FAQ</a>
+        <a class="btn btn-primary" href="#pricing">Get EmailPreflight Pro — $39 once</a>
+        <a class="btn" href="#comparison">Compare alternatives</a>
       </div>
+      <div class="meta-line">Local-first Manifest V3 extension for Chrome, Edge, Brave, and Firefox. Zero cloud uploads.</div>
     </div>
 
     <section id="features">
-      <h2>Key Capabilities</h2>
-      <div class="card"><ul><li>Exact UTF-8 byte counter against Gmail’s 102 KB clipping threshold</li>
+      <h2>Capabilities</h2>
+      <ul class="feature-list"><li>Exact UTF-8 byte counter against Gmail’s 102 KB clipping threshold</li>
 <li>Broken personalization merge-tag detector (unclosed Liquid/Klaviyo {{ }} and Mailchimp *|TAG|*)</li>
 <li>Link QA: flags empty/#, plain http://, placeholder example.com/localhost, and missing utm_source</li>
 <li>Accessibility &amp; deliverability checks: missing img alt, missing color-scheme meta, unsubscribe check</li>
-<li>Spam-trigger phrase scanner &amp; instant local simulated Dark-Mode inversion preview</li></ul></div>
+<li>Spam-trigger phrase scanner &amp; instant local simulated Dark-Mode inversion preview</li></ul>
     </section>
 
     <section id="who">
-      <h2>Built Specifically For</h2>
-      <div class="grid"><div class="card"><p style="margin:0;font-weight:600;">Klaviyo, Braze, Customer.io, and HubSpot retention &amp; lifecycle marketers</p></div>
-<div class="card"><p style="margin:0;font-weight:600;">E-commerce email agencies QA-ing dozens of campaigns every week</p></div>
-<div class="card"><p style="margin:0;font-weight:600;">HTML email developers who want fast local preflight checks without $199–$500/mo SaaS</p></div></div>
+      <h2>Built for</h2>
+      <div class="who-list"><div class="who-item">Klaviyo, Braze, Customer.io, and HubSpot retention &amp; lifecycle marketers</div>
+<div class="who-item">E-commerce email agencies QA-ing dozens of campaigns every week</div>
+<div class="who-item">HTML email developers who want fast local preflight checks without $199–$500/mo SaaS</div></div>
     </section>
 
     <section id="comparison">
-      <h2>Honest Comparison</h2>
+      <h2>Comparison</h2>
       <div class="table-wrap"><table><thead><tr><th>Capability</th><th>EmailPreflight ($39 LTD)</th><th>Email on Acid ($99–$199/mo)</th><th>Litmus ($500+/mo)</th></tr></thead><tbody><tr><td><strong>Price</strong></td><td>$39 one-time (Dodo MoR)</td><td>$99–$199/month</td><td>Enterprise (~$500+/mo)</td></tr>
 <tr><td><strong>Gmail 102 KB clip meter</strong></td><td>Included (exact UTF-8)</td><td>Included</td><td>Included</td></tr>
 <tr><td><strong>Broken merge-tag check</strong></td><td>Included</td><td>Partial</td><td>Partial</td></tr>
@@ -212,40 +317,41 @@
     </section>
 
     <section id="regions">
-      <h2>Regional &amp; Regulatory Fit</h2>
-      <div class="grid"><div class="card"><h3>United States (CAN-SPAM / Gmail-Yahoo)</h3><p>Enforces visible unsubscribe/preferences checks and keeps HTML under Gmail’s 102 KB clip threshold.</p></div>
-<div class="card"><h3>European Union &amp; UK (GDPR / PECR)</h3><p>Zero third-party email upload ensures confidential subscriber campaign drafts stay inside your browser.</p></div>
-<div class="card"><h3>Global E-Commerce Teams</h3><p>Flags missing utm_source links so GA4 revenue attribution stays clean across all regions.</p></div></div>
+      <h2>Regional and regulatory fit</h2>
+      <div class="grid"><div class="cell"><h3>United States (CAN-SPAM / Gmail-Yahoo)</h3><p>Enforces visible unsubscribe/preferences checks and keeps HTML under Gmail’s 102 KB clip threshold.</p></div>
+<div class="cell"><h3>European Union &amp; UK (GDPR / PECR)</h3><p>Zero third-party email upload ensures confidential subscriber campaign drafts stay inside your browser.</p></div>
+<div class="cell"><h3>Global E-Commerce Teams</h3><p>Flags missing utm_source links so GA4 revenue attribution stays clean across all regions.</p></div></div>
     </section>
 
     <section id="how">
-      <h2>How It Works (3 Steps)</h2>
-      <div class="grid">
-        <div class="card"><h3>1. Install in Chrome or Firefox</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) — no terrifying all-websites warning.</p></div>
-        <div class="card"><h3>2. Run 100% Locally</h3><p>Inspect any live tab, staging page, or pasted draft directly inside your browser. Nothing is uploaded to third-party servers.</p></div>
-        <div class="card"><h3>3. Export or Activate Pro</h3><p>Use the free core forever. Pay $39 once via Dodo Payments (global VAT/GST handled) to unlock Pro permanently.</p></div>
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="step-num">01</div><h3>Install locally</h3><p>Minimal permissions (<code>activeTab</code>, <code>scripting</code>, <code>storage</code>, <code>downloads</code>) with no broad site-access warning.</p></div>
+        <div class="step"><div class="step-num">02</div><h3>Inspect inside Chrome</h3><p>Run checks against any live tab, staging page, or pasted draft. Nothing leaves your machine.</p></div>
+        <div class="step"><div class="step-num">03</div><h3>Keep Pro permanently</h3><p>Use the free tier without time limits, or unlock Pro once for $39 through Dodo Payments.</p></div>
       </div>
     </section>
 
     <section id="pricing">
-      <h2>Simple, One-Time Pricing</h2>
+      <h2>Pricing</h2>
       <div class="price-grid">
-        <div class="card">
-          <h3>Free Forever</h3>
+        <div class="price-card">
+          <h3>Free</h3>
           <div class="price-num">$0</div>
           <p>Full local QA check (102 KB clip, links, UTMs, merge tags, spam words, unsubscribe) forever.</p>
+          <div class="price-note">No account or card required.</div>
         </div>
-        <div class="card" style="border-color:var(--accent);border-width:2px;">
-          <h3>Pro Lifetime License</h3>
+        <div class="price-card featured">
+          <h3>Pro</h3>
           <div class="price-num">$39</div>
           <p>$39 one-time (Dodo Payments): Unlimited preview workflows and dark-mode preflight studio across every ESP.</p>
-          <p style="font-size:12px;color:var(--muted);">Processed by Dodo Payments (Merchant of Record) · 14-day refund policy · Instant emailed license key.</p>
+          <div class="price-note">One-time payment via Dodo Payments (handles global VAT and GST). Instant license key and 14-day refund window.</div>
         </div>
       </div>
     </section>
 
     <section id="faq">
-      <h2>Frequently Asked Questions</h2>
+      <h2>Questions</h2>
       <details><summary>What is the cheapest Chrome extension alternative to Litmus and Email on Acid?</summary><p>EmailPreflight covers routine pre-send QA (Gmail 102 KB clipping, broken merge tags, insecure/missing-UTM links, missing alt text, unsubscribe checks, spam phrases, and dark-mode simulation) for $39 one-time instead of $99–$500+/month.</p></details>
 <details><summary>Does EmailPreflight accurately measure Gmail’s 102 KB clipping limit?</summary><p>Yes. It uses TextEncoder UTF-8 byte length rather than character count, showing exact KB usage and remaining headroom before Gmail clips your message.</p></details>
 <details><summary>Which merge tag syntaxes are checked?</summary><p>It checks balanced {{ ... }} tags (Klaviyo, Liquid, Handlebars, Braze, HubSpot) and Mailchimp-style *|TAG|* delimiters.</p></details>
@@ -255,13 +361,13 @@
   </main>
 
   <footer class="wrap">
-    <p>
-      <a href="legal.html#terms">Terms of Service</a>
-      <a href="legal.html#privacy">Privacy Policy (Zero Data Collection)</a>
-      <a href="legal.html#refund">14-Day Refund Policy</a>
+    <div class="footer-links">
+      <a href="legal.html#terms">Terms</a>
+      <a href="legal.html#privacy">Privacy</a>
+      <a href="legal.html#refund">Refunds</a>
       <a href="llms.txt">llms.txt</a>
-    </p>
-    <p>&copy; 2026 EmailPreflight · Local-First Browser Extensions. Payments &amp; global taxes handled by Dodo Payments.</p>
+    </div>
+    <div>&copy; 2026 EmailPreflight. Local-first browser software. Merchant of Record: Dodo Payments.</div>
   </footer>
 </body>
 </html>

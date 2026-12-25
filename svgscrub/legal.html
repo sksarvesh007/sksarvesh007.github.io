@@ -5,30 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>SVGScrub — Terms, Privacy &amp; Refund Policy</title>
   <meta name="robots" content="index,follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 780px; margin: 40px auto; padding: 0 20px; color: #0f172a; line-height: 1.65; }
-    h1 { border-bottom: 3px solid #0891b2; padding-bottom: 10px; }
-    h2 { margin-top: 32px; color: #0891b2; }
-    a { color: #0891b2; }
+    :root { color-scheme: light dark; --bg: #fff; --ink: #09090b; --ink-2: #52525b; --muted: #71717a; --line: rgba(9,9,11,0.085); --surface: #f7f7f8; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #09090b; --ink: #f4f4f5; --ink-2: #a1a1aa; --muted: #71717a; --line: rgba(255,255,255,0.085); --surface: #111113; } }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+    main { max-width: 680px; margin: 0 auto; padding: 56px 24px 96px; }
+    a { color: var(--ink); text-underline-offset: 3px; }
+    .back { font-size: 13.5px; color: var(--ink-2); text-decoration: none; display: inline-block; margin-bottom: 32px; }
+    .back:hover { color: var(--ink); }
+    h1 { font-size: 32px; font-weight: 600; letter-spacing: -0.035em; margin: 0 0 8px; }
+    .updated { font-size: 13px; color: var(--muted); margin: 0 0 40px; }
+    h2 { font-size: 18px; font-weight: 600; letter-spacing: -0.02em; margin: 40px 0 12px; padding-top: 28px; border-top: 1px solid var(--line); }
+    p, li { color: var(--ink-2); font-size: 15px; }
+    strong { color: var(--ink); font-weight: 500; }
+    code { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12.5px; background: var(--surface); border: 1px solid var(--line); padding: 1px 6px; border-radius: 5px; }
   </style>
 </head>
 <body>
-  <p><a href="./">&larr; Back to SVGScrub</a></p>
-  <h1>Legal Policies — SVGScrub</h1>
-  <p><em>Last updated: 2026-12-24</em></p>
+  <main>
+    <a class="back" href="./">&larr; Back to SVGScrub</a>
+    <h1>Legal policies</h1>
+    <p class="updated">SVGScrub — last updated 2026-12-24</p>
 
-  <h2 id="privacy">Privacy Policy (Zero Data Collection)</h2>
-  <p>SVGScrub runs 100% locally inside your web browser. We do <strong>not</strong> collect, transmit, store, sell, or share your browsing history, page contents, pasted text, screenshots, reports, or personal data.</p>
-  <ul>
-    <li><strong>Local storage only:</strong> Preferences, drafts, history, and license activation status stay inside your browser’s <code>chrome.storage.local</code>.</li>
-    <li><strong>Optional license validation:</strong> Only when you click <em>Validate &amp; Activate</em> does the extension send your license key string to Dodo Payments’ public license validation endpoint (<code>POST https://live.dodopayments.com/licenses/validate</code>).</li>
-    <li><strong>No analytics / No ads / No trackers:</strong> Zero telemetry SDKs are bundled.</li>
-  </ul>
+    <h2 id="privacy">Privacy policy</h2>
+    <p>SVGScrub executes 100% locally inside your browser. We do <strong>not</strong> collect, transmit, store, sell, or share browsing history, page contents, pasted text, screenshots, reports, or personal data.</p>
+    <ul>
+      <li><strong>Local storage only:</strong> Preferences, drafts, history, and activation state stay inside <code>chrome.storage.local</code>.</li>
+      <li><strong>Optional license check:</strong> Only when you click <em>Validate &amp; Activate</em> does the extension send your license key string to Dodo Payments (<code>POST https://live.dodopayments.com/licenses/validate</code>).</li>
+      <li><strong>No analytics or ads:</strong> Zero telemetry SDKs are bundled.</li>
+    </ul>
 
-  <h2 id="terms">Terms of Service</h2>
-  <p>Purchasing a one-time license grants a perpetual, non-exclusive license to use Pro features of SVGScrub under Manifest V3-compatible browsers. Software is provided “as is” without warranty of merchantability or legal advice. Where an extension touches regulatory, patent, accessibility, or contract topics, outputs are technical aids and do not replace qualified legal counsel.</p>
+    <h2 id="terms">Terms of service</h2>
+    <p>Purchasing a one-time license grants a perpetual, non-exclusive license to use Pro features of SVGScrub in Manifest V3 browsers. Software is provided “as is” without warranty of merchantability or legal advice. Where an extension references regulatory, patent, accessibility, or contract topics, outputs are technical aids and do not replace qualified legal counsel.</p>
 
-  <h2 id="refund">14-Day Refund Policy</h2>
-  <p>All payments are processed by <strong>Dodo Payments</strong> acting as Merchant of Record (handling global VAT, GST, and sales taxes). If SVGScrub does not work for your workflow, request a full refund within <strong>14 calendar days</strong> of purchase by replying to your Dodo Payments receipt email or contacting support. Refunded license keys are automatically revoked.</p>
+    <h2 id="refund">Refund policy</h2>
+    <p>All payments are processed by <strong>Dodo Payments</strong> acting as Merchant of Record (handling global VAT, GST, and sales taxes). If SVGScrub does not fit your workflow, request a full refund within <strong>14 calendar days</strong> of purchase by replying to your Dodo Payments receipt email. Refunded license keys are automatically revoked.</p>
+  </main>
 </body>
 </html>
