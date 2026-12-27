@@ -32,7 +32,7 @@
       >
       <nav>
         <a href="#projects">Work</a><a href="#experience">Experience</a
-        ><a href="#contact">Contact ↘</a>
+        ><a href="#contact">Contact</a>
       </nav>
     </header>
     <main>
@@ -49,64 +49,97 @@
             role="img"
             aria-label="A vermilion sun rising over layers of ink mountains"
           ></canvas>
-          <button id="print" aria-label="Generate another mountain print">
-            ↻ &nbsp; Print 01
-          </button>
+          <output id="edition" aria-live="polite">Print 01</output>
+        </div>
+        <div class="controls" aria-label="Landscape studio">
+          <div id="colors" role="group" aria-label="Sky color">
+            <button aria-pressed="true">Dawn</button
+            ><button aria-pressed="false">Dusk</button
+            ><button aria-pressed="false">Night</button>
+          </div>
+          <label for="sun">Sun position</label
+          ><input
+            type="range"
+            id="sun"
+            min="41"
+            max="76"
+            value="65"
+            aria-label="Sun or moon position"
+          />
+          <div class="tools">
+            <button id="print">New print</button
+            ><button id="save">Save PNG</button>
+          </div>
         </div>
         <div class="bio">
           <div>
             <span class="dot"></span> Founding AI Engineer<br />
-            &nbsp; &nbsp; at <a href="https://usesidecar.com/">Sidecar ↗</a>
+            &nbsp; &nbsp; at <a href="https://usesidecar.com/">Sidecar</a>
           </div>
           <p>
             I build tools for people who build with AI. My work spans coding
             agents, inference systems and real-time voice.
           </p>
-          <a class="next" href="#projects" aria-label="Selected work">↓</a>
         </div>
       </section>
       <section id="projects">
         <div class="topline">
           <span>01 / Selected work</span
-          ><a href="https://github.com/sksarvesh007">All repositories ↗</a>
+          ><a href="https://github.com/sksarvesh007">All repositories</a>
+        </div>
+        <div class="filter" role="group" aria-label="Project language">
+          <button aria-pressed="true">All</button
+          ><button aria-pressed="false">Python</button
+          ><button aria-pressed="false">JavaScript</button
+          ><button aria-pressed="false">TypeScript</button>
         </div>
         <a class="project" href="/agentux/"
           ><strong>AgentUX</strong
           ><span
             >Find where coding agents struggle with your SDK using
             Raven-1.</span
-          ><em>Python</em>↗</a
+          ><em>Python</em></a
         >
         <a class="project" href="https://github.com/sksarvesh007/antiglaude"
           ><strong>antiglaude</strong
           ><span
             >A compatibility gateway connecting Claude Code with Gemini
             inference.</span
-          ><em>Python</em>↗</a
+          ><em>Python</em></a
         >
         <a class="project" href="https://github.com/sksarvesh007/ultracodex"
           ><strong>ultracodex</strong
           ><span
             >Run Codex agents in parallel and review their changes in one
             place.</span
-          ><em>JavaScript</em>↗</a
+          ><em>JavaScript</em></a
         >
         <a class="project" href="https://github.com/sksarvesh007/segretrace"
           ><strong>segretrace</strong
           ><span
             >Trace SQLAlchemy queries to source and identify blocking
             calls.</span
-          ><em>Python</em>↗</a
+          ><em>Python</em></a
         >
         <a class="project" href="https://github.com/sksarvesh007/PRune"
           ><strong>PRune</strong
           ><span
             >Automatically close browser tabs for merged pull requests.</span
-          ><em>TypeScript</em>↗</a
+          ><em>TypeScript</em></a
         >
         <details>
           <summary>More projects</summary>
-          <div class="more"></div>
+          <div class="more">
+            <a href="https://github.com/sksarvesh007/mem0-voice-agent"
+              >mem0-voice-agent</a
+            ><a href="https://github.com/sksarvesh007/multi-tool-use-agent"
+              >multi-tool-use-agent</a
+            ><a href="https://github.com/sksarvesh007/adaptive-rag"
+              >adaptive-rag</a
+            ><a href="https://github.com/sksarvesh007/codebotica.ai"
+              >codebotica.ai</a
+            >
+          </div>
         </details>
       </section>
       <section id="experience">
@@ -138,13 +171,14 @@
         <div class="topline">03 / Contact</div>
         <h2>Get in touch<span>.</span></h2>
         <a class="email" href="mailto:khodwesarvesh007@gmail.com"
-          >khodwesarvesh007@gmail.com ↗</a
+          >khodwesarvesh007@gmail.com</a
         >
+        <button id="copyEmail">Copy email</button>
         <nav aria-label="Contact links">
-          <a href="https://x.com/SKSarvesh007">X / Twitter ↗</a>
-          <a href="https://www.linkedin.com/in/sarvesh-khodwe/">LinkedIn ↗</a
-          ><a href="https://github.com/sksarvesh007">GitHub ↗</a
-          ><a href="#">Back to top ↑</a>
+          <a href="https://x.com/SKSarvesh007">X / Twitter</a>
+          <a href="https://www.linkedin.com/in/sarvesh-khodwe/">LinkedIn</a
+          ><a href="https://github.com/sksarvesh007">GitHub</a
+          ><a href="#">Back to top</a>
         </nav>
       </section>
     </main>

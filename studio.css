@@ -91,20 +91,6 @@ button,
 summary {
   cursor: pointer;
 }
-button {
-  position: absolute;
-  right: 18px;
-  bottom: 16px;
-  border: 1px solid #ffffff88;
-  background: #16151088;
-  color: white;
-  border-radius: 22px;
-  padding: 7px 14px;
-}
-button:hover {
-  background: var(--paper);
-  color: var(--ink);
-}
 .bio {
   padding: 34px 0;
   align-items: start;
@@ -120,19 +106,12 @@ button:hover {
 }
 .bio p {
   font-size: clamp(22px, 2.35vw, 40px);
-  max-width: 56%;
+  width: 66%;
   margin: 0;
   letter-spacing: -0.04em;
   line-height: 1.2;
 }
-.next {
-  font-size: 34px;
-  border: 1px solid;
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  text-align: center;
-}
+
 section:not(.hero) {
   border-top: 1px solid;
   margin-top: 95px;
@@ -140,7 +119,7 @@ section:not(.hero) {
 .project,
 .job {
   display: grid;
-  grid-template-columns: 34% 1fr 13% 24px;
+  grid-template-columns: 34% 1fr 13%;
   align-items: center;
   gap: 20px;
   border-top: 1px solid var(--rule);
@@ -193,12 +172,12 @@ details {
   }
   canvas {
     aspect-ratio: 1.35;
-    object-position: 65%;
+    object-position: 56%;
   }
   h1 {
     white-space: normal;
     font-size: 23vw;
-    line-height: 0.87;
+    line-height: 0.95;
     margin: 8px 0 26px -0.05em;
   }
   .bio {
@@ -208,7 +187,7 @@ details {
   .bio p {
     grid-row: 2;
     grid-column: span 2;
-    max-width: none;
+    width: 100%;
   }
   .project,
   .job {
@@ -249,4 +228,170 @@ details {
 #contact nav {
   flex-wrap: wrap;
   row-gap: 22px;
+}
+:focus-visible {
+  outline: 3px solid #1a6ba2;
+  outline-offset: 3px;
+}
+header nav a,
+#contact nav a,
+summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.land output {
+  position: absolute;
+  bottom: 14px;
+  left: 18px;
+  color: white;
+  font: 12px monospace;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 4px black;
+}
+.controls,
+.filter,
+#colors,
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.controls {
+  padding: 12px 0;
+  gap: 18px;
+  border-bottom: 1px solid var(--rule);
+}
+button {
+  font: 500 14px Arial;
+  text-transform: none;
+  letter-spacing: 0;
+  background: transparent;
+  padding: 0 16px;
+  min-height: 44px;
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: 24px;
+}
+button:hover {
+  border-color: currentColor;
+}
+button[aria-pressed="true"],
+#print {
+  background: var(--ink);
+  color: var(--paper);
+}
+#save,
+#copyEmail {
+  border-color: var(--rule);
+}
+#copyEmail {
+  margin: 0 0 56px 18px;
+  vertical-align: middle;
+}
+#colors button::before {
+  content: "";
+  display: inline-block;
+  border-radius: 50%;
+  width: 11px;
+  height: 11px;
+  margin-right: 7px;
+  background: #fb522c;
+}
+#colors button:nth-child(2)::before {
+  background: #bd8ac4;
+}
+#colors button:nth-child(3)::before {
+  background: #526fff;
+}
+.controls label {
+  font: 12px monospace;
+  margin-left: auto;
+}
+#sun {
+  accent-color: var(--red);
+  flex: 1;
+  min-width: 80px;
+  max-width: 260px;
+  height: 36px;
+  cursor: ew-resize;
+}
+.tools {
+  margin-left: auto;
+}
+.filter {
+  margin-bottom: 18px;
+}
+.project[hidden] {
+  display: none;
+}
+.project:is(:hover, :focus-visible) strong,
+.more a:hover,
+nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.13em;
+}
+summary {
+  list-style: none;
+  gap: 12px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary:before {
+  content: "+";
+  font-size: 21px;
+}
+details[open] summary:before {
+  content: "−";
+}
+@media (max-width: 970px) {
+  .controls {
+    gap: 8px;
+  }
+  .controls label {
+    font-size: 0;
+  }
+  .controls button,
+  .filter button {
+    padding: 0 10px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 720px) {
+  .controls {
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .controls label {
+    font-size: 12px;
+    margin: 0;
+  }
+  #colors,
+  .tools {
+    grid-column: span 2;
+    justify-content: space-between;
+    margin: 0;
+  }
+  #sun {
+    max-width: none;
+    width: 100%;
+  }
+  .tools button {
+    flex: 1;
+  }
+  .project em {
+    display: block;
+  }
+  .email {
+    margin: 0 0 14px;
+  }
+  #copyEmail {
+    display: block;
+    margin: 0 0 28px;
+  }
+  .bio {
+    padding: 22px 0;
+  }
 }
