@@ -42,35 +42,57 @@
           ><time>Bengaluru · IST</time>
         </div>
         <h1>Sarvesh Khodwe</h1>
-        <div class="land">
-          <canvas
-            width="2048"
-            height="680"
-            role="img"
-            aria-label="A vermilion sun rising over layers of ink mountains"
-          ></canvas>
-          <output id="edition" aria-live="polite">Print 01</output>
-        </div>
-        <div class="controls" aria-label="Landscape studio">
-          <div id="colors" role="group" aria-label="Sky color">
-            <button aria-pressed="true">Dawn</button
-            ><button aria-pressed="false">Dusk</button
-            ><button aria-pressed="false">Night</button>
-          </div>
-          <label for="sun">Sun position</label
-          ><input
-            type="range"
-            id="sun"
-            min="41"
-            max="76"
-            value="65"
-            aria-label="Sun or moon position"
+        <div class="gallery">
+          <img
+            src="crossings.webp"
+            alt="A porter with stacked yellow cargo looks out over a volcanic valley beneath five suspended figures."
+            id="tribute"
+            fetchpriority="high"
           />
-          <div class="tools">
-            <button id="print">New print</button
-            ><button id="save">Save PNG</button>
+          <div class="land" hidden>
+            <canvas
+              width="2048"
+              height="680"
+              role="img"
+              aria-label="A vermilion sun rising over layers of ink mountains"
+            ></canvas>
+            <output id="edition" aria-live="polite">Print 01</output>
+          </div>
+          <div class="galleryLine">
+            <div class="switcher" role="group" aria-label="Choose a print">
+              <button aria-pressed="true">Death Stranding</button>
+              <button aria-pressed="false">Low Roar</button>
+              <button aria-pressed="false">Print studio</button>
+            </div>
+            <button id="expand">View print</button>
+          </div>
+          <div class="controls" hidden aria-label="Landscape studio">
+            <div id="colors" role="group" aria-label="Sky color">
+              <button aria-pressed="true">Dawn</button
+              ><button aria-pressed="false">Dusk</button
+              ><button aria-pressed="false">Night</button>
+            </div>
+            <label for="sun">Sun position</label
+            ><input
+              type="range"
+              id="sun"
+              min="41"
+              max="76"
+              value="65"
+              aria-label="Sun or moon position"
+            />
+            <div class="tools">
+              <button id="print">New print</button
+              ><button id="save">Save PNG</button>
+            </div>
           </div>
         </div>
+        <dialog id="printView" aria-labelledby="caption">
+          <div>
+            <span id="caption"></span><button id="closePrint">Close</button>
+          </div>
+          <img alt="" id="enlarged" />
+        </dialog>
         <div class="bio">
           <div>
             <span class="dot"></span> Founding AI Engineer<br />

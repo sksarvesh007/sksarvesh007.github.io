@@ -197,3 +197,39 @@ copy.onclick = async () => {
   }
   setTimeout(() => (copy.textContent = "Copy email"), 2200);
 };
+
+const tribute = document.querySelector("#tribute");
+const galleryLabels = [
+  "Crossings · A Death Stranding tribute",
+  "Echoes · A Low Roar tribute",
+  "Landscape studio",
+];
+const pictures = [
+  ["crossings.webp", tribute.alt],
+  [
+    "echoes.webp",
+    "A reindeer and a distant figure reflected in an Icelandic lagoon beneath a copper sun.",
+  ],
+];
+let selected = 0;
+group(".switcher", (index) => {
+  selected = index;
+  tribute.hidden = index === 2;
+  document.querySelector(".land").hidden = index !== 2;
+  document.querySelector(".controls").hidden = index !== 2;
+  if (index < 2) {
+    tribute.src = pictures[index][0];
+    tribute.alt = pictures[index][1];
+    tribute.dataset.index = index;
+  }
+});
+const modal = document.querySelector("#printView");
+document.querySelector("#expand").onclick = () => {
+  const enlarged = document.querySelector("#enlarged");
+  document.querySelector("#caption").textContent = galleryLabels[selected];
+  enlarged.src = selected === 2 ? canvas.toDataURL() : tribute.src;
+  enlarged.alt =
+    selected === 2 ? canvas.getAttribute("aria-label") : tribute.alt;
+  modal.showModal();
+};
+document.querySelector("#closePrint").onclick = () => modal.close();

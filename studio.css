@@ -395,3 +395,95 @@ details[open] summary:before {
     padding: 22px 0;
   }
 }
+[hidden] {
+  display: none !important;
+}
+#tribute {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3/1;
+  object-fit: cover;
+}
+.galleryLine,
+.switcher,
+dialog > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.galleryLine {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.switcher {
+  gap: 8px;
+}
+.switcher button {
+  border-radius: 4px;
+  font: 13px monospace;
+  letter-spacing: -0.03em;
+}
+.switcher [aria-pressed="true"] {
+  background: transparent;
+  color: var(--ink);
+  font-weight: 700;
+}
+.switcher [aria-pressed="true"]:before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: var(--red);
+  border-radius: 50%;
+  margin-right: 8px;
+}
+#expand,
+#closePrint {
+  border-color: var(--rule);
+}
+dialog {
+  padding: 15px;
+  background: var(--paper);
+  border: 0;
+  width: 96%;
+  max-width: 1900px;
+}
+dialog::backdrop {
+  background: #141616db;
+}
+dialog img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+dialog > div {
+  margin-bottom: 14px;
+}
+#caption {
+  font: 14px monospace;
+}
+@media (max-width: 750px) {
+  #tribute {
+    aspect-ratio: 1.35;
+    object-position: 26%;
+  }
+  #tribute[data-index="1"] {
+    object-position: 80%;
+  }
+  .galleryLine {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .switcher {
+    width: 100%;
+    gap: 0;
+  }
+  .switcher button {
+    padding: 0 3px;
+    font-size: clamp(11px, 3vw, 14px);
+  }
+  #expand {
+    width: 100%;
+    min-height: 40px;
+  }
+}
