@@ -1,0 +1,21 @@
+name: Portfolio interaction checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  chrome:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: npm ci && npm run build && git diff --exit-code -- valley.min.js
+      - run: python -m pip install playwright
+      - run: |
+          python -m http.server 8722 --bind 127.0.0.1 &
+          python tests/world.py http://127.0.0.1:8722/
+          python tests/no_gpu.py http://127.0.0.1:8722/

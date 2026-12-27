@@ -22,8 +22,10 @@
     />
     <meta property="og:url" content="https://sksarvesh007.github.io/" />
     <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="data:," />
     <link rel="stylesheet" href="studio.css" />
     <script defer src="studio.js"></script>
+    <script defer src="valley.min.js"></script>
   </head>
   <body>
     <header>
@@ -31,77 +33,92 @@
         >SK<span>✳</span></a
       >
       <nav>
-        <a href="#projects">Work</a><a href="#experience">Experience</a
-        ><a href="#contact">Contact</a>
+        <a href="#projects">Work</a><a href="#low-roar">Low Roar</a
+        ><a href="#experience">Experience</a><a href="#contact">Contact</a>
       </nav>
     </header>
     <main>
       <section class="hero">
-        <div class="topline">
-          <span>Independent projects &amp; applied AI</span
-          ><time>Bengaluru · IST</time>
-        </div>
-        <h1>Sarvesh Khodwe</h1>
-        <div class="gallery">
-          <img
-            src="crossings.webp"
-            alt="A porter with stacked yellow cargo looks out over a volcanic valley beneath five suspended figures."
-            id="tribute"
-            fetchpriority="high"
-          />
-          <div class="land" hidden>
-            <canvas
-              width="2048"
-              height="680"
-              role="img"
-              aria-label="A vermilion sun rising over layers of ink mountains"
-            ></canvas>
-            <output id="edition" aria-live="polite">Print 01</output>
-          </div>
-          <div class="galleryLine">
-            <div class="switcher" role="group" aria-label="Choose a print">
-              <button aria-pressed="true">Death Stranding</button>
-              <button aria-pressed="false">Low Roar</button>
-              <button aria-pressed="false">Print studio</button>
-            </div>
-            <button id="expand">View print</button>
-          </div>
-          <div class="controls" hidden aria-label="Landscape studio">
-            <div id="colors" role="group" aria-label="Sky color">
-              <button aria-pressed="true">Dawn</button
-              ><button aria-pressed="false">Dusk</button
-              ><button aria-pressed="false">Night</button>
-            </div>
-            <label for="sun">Sun position</label
-            ><input
-              type="range"
-              id="sun"
-              min="41"
-              max="76"
-              value="65"
-              aria-label="Sun or moon position"
-            />
-            <div class="tools">
-              <button id="print">New print</button
-              ><button id="save">Save PNG</button>
-            </div>
-          </div>
-        </div>
-        <dialog id="printView" aria-labelledby="caption">
+        <div class="intro">
           <div>
-            <span id="caption"></span><button id="closePrint">Close</button>
-          </div>
-          <img alt="" id="enlarged" />
-        </dialog>
-        <div class="bio">
-          <div>
-            <span class="dot"></span> Founding AI Engineer<br />
-            &nbsp; &nbsp; at <a href="https://usesidecar.com/">Sidecar</a>
+            <div class="topline"><time>Bengaluru · IST</time></div>
+            <h1>Sarvesh Khodwe<span>.</span></h1>
           </div>
           <p>
-            I build tools for people who build with AI. My work spans coding
-            agents, inference systems and real-time voice.
+            Founding AI Engineer at
+            <a href="https://usesidecar.com/">Sidecar</a>. I build coding
+            agents, inference systems and tools for developers.
           </p>
+        </div>
+        <div id="valley">
+          <canvas
+            id="world"
+            tabindex="0"
+            aria-label="Interactive clay valley. Move the parcel with A and D, change daylight with W and S, press R for rain or F for flowers."
+            aria-describedby="instructions"
+          ></canvas>
+          <a id="letter" hidden href="#low-roar">Read the postcard</a>
+          <div class="paper">Valley Post <span id="postmark">01</span></div>
+          <output id="message" aria-live="polite"
+            >Drag the yellow parcel to the radio tower.</output
+          >
+        </div>
+        <div class="under">
+          <div id="instructions">
+            Drag the parcel, sun or cloud. Tap the grass to plant flowers.
+          </div>
+          <div class="studioTools">
+            <button id="keys">Keys</button><button id="save">Save print</button>
+          </div>
+        </div>
+        <dialog id="help">
+          <h2>Valley Post</h2>
+          <p>
+            Focus the scene and use A and D to move the parcel. W and S change
+            the light. Press R to rain on the hillside, F to plant a flower, and
+            P to deliver the parcel.
+          </p>
+          <form method="dialog"><button>Close</button></form>
+        </dialog>
+      </section>
+      <section class="postcard" id="low-roar">
+        <figure>
+          <img
+            src="ryan.jpg"
+            width="1198"
+            height="1299"
+            alt="Ryan Karazija singing and playing guitar in Frankfurt in 2012."
+            loading="lazy"
+          />
+          <figcaption>
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Ryan_Karazija_(low_quality).jpg"
+              >Stefan Flöper / Wikimedia Commons</a
+            >
+            /
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+              >CC BY-SA 4.0</a
+            >
+          </figcaption>
+        </figure>
+        <div>
+          <span class="kicker">A note from the valley</span>
+          <h2>The space between deliveries.</h2>
+          <p>
+            In <em>Death Stranding</em>, a long walk can become a listening
+            room. A hillside opens up, a Low Roar song comes in, and for a few
+            minutes the landscape feels less empty.
+          </p>
+          <p>
+            Ryan Karazija started Low Roar after moving to Reykjavík. This
+            little valley is a quiet tribute to him and to the feeling of
+            carrying something a long way for someone else.
+          </p>
+          <a
+            class="interview"
+            href="https://www.voicemag.uk/interview/6753/interview-with-low-roar"
+            >Read Ryan’s interview</a
+          >
         </div>
       </section>
       <section id="projects">
