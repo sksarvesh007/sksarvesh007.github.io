@@ -239,3 +239,14 @@ details {
     scroll-behavior: auto;
   }
 }
+.email {
+  display: inline-block;
+  font-size: clamp(17px, 4.8vw, 48px);
+  letter-spacing: -0.05em;
+  border-bottom: 1px solid;
+  margin-bottom: 56px;
+}
+#contact nav {
+  flex-wrap: wrap;
+  row-gap: 22px;
+}
