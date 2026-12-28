@@ -1,6 +1,6 @@
 // The background is baked from the same camera and mesh as the WebGL scene.
 export function paintLayer(canvas, image, camera, screen, objects) {
-  const { level, parcel, cloud, sun, drops, flowers } = objects;
+  const { night, level, parcel, cloud, sun, drops, flowers } = objects;
   const ctx = canvas.getContext("2d");
   const scale = canvas.clientWidth / (camera.right * 2);
   ctx.setTransform(
@@ -34,12 +34,16 @@ export function paintLayer(canvas, image, camera, screen, objects) {
     sy,
     0.91 * scale,
     0.91 * scale,
-    "#ffeb76",
-    level > 0.5 ? "#ffae2e" : "#e6562b",
+    night ? "#ffffff" : "#ffeb76",
+    night ? "#bbd9ff" : level > 0.5 ? "#ffae2e" : "#e6562b",
   );
   if (image.naturalWidth) {
     ctx.save();
-    ctx.filter = "brightness(" + (0.56 + level * 0.5) + ")";
+    ctx.filter = night
+      ? "brightness(" +
+        (0.24 + level * 0.32) +
+        ") saturate(.7) hue-rotate(32deg)"
+      : "brightness(" + (0.56 + level * 0.5) + ")";
     ctx.drawImage(
       image,
       canvas.clientWidth / 2 - 12 * scale,
@@ -61,8 +65,8 @@ export function paintLayer(canvas, image, camera, screen, objects) {
       cy + dy * scale,
       size * scale,
       size * 0.83 * scale,
-      "#fffef4",
-      "#d8c8c2",
+      night ? "#a4b3dd" : "#fffef4",
+      night ? "#64678d" : "#d8c8c2",
     );
   }
   if (drops.visible)
@@ -86,6 +90,10 @@ export function paintLayer(canvas, image, camera, screen, objects) {
   ctx.restore();
   for (const flower of flowers) {
     const [x, y] = screen(flower, 0.5);
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(flower.scale.x / 1.18, flower.scale.x / 1.18);
+    ctx.translate(-x, -y);
     for (let i = 0; i < 5; i++)
       ellipse(
         x + Math.cos(i * 1.257) * scale * 0.14,
@@ -96,5 +104,6 @@ export function paintLayer(canvas, image, camera, screen, objects) {
         "#ee6969",
       );
     ellipse(x, y, scale * 0.1, scale * 0.1, "#fff9da", "#ffba13");
+    ctx.restore();
   }
 }

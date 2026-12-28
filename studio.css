@@ -34,7 +34,7 @@ summary:hover {
   color: var(--red);
 }
 :focus-visible {
-  outline: 3px solid #a13e26;
+  outline: 3px solid var(--red);
   outline-offset: 3px;
 }
 header,
@@ -124,7 +124,6 @@ h2 span {
   letter-spacing: -0.02em;
 }
 .intro a,
-.interview,
 figcaption a,
 .topline a,
 .more a {
@@ -143,7 +142,7 @@ figcaption a,
   width: 100%;
   height: 100%;
   display: block;
-  touch-action: none;
+  touch-action: pinch-zoom;
   cursor: crosshair;
 }
 #world:focus-visible {
@@ -193,7 +192,7 @@ button:hover {
 }
 button[aria-pressed="true"],
 #save {
-  color: white;
+  color: var(--paper);
   background: var(--ink);
 }
 .studioTools,
@@ -218,40 +217,10 @@ section:not(.hero) {
   margin-top: clamp(52px, 7vw, 110px);
   padding-top: 34px;
 }
-.postcard {
-  display: grid;
-  grid-template-columns: 36% 1fr;
-  align-items: center;
-  gap: 8%;
-  padding-inline: 6%;
-}
-.postcard > div {
-  max-width: 660px;
-}
-.postcard figure {
-  margin: 20px 0;
-  transform: rotate(-2deg);
-  padding: 12px;
-  background: white;
-  box-shadow: 0 6px 28px #36201219;
-}
-.postcard img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
 figcaption {
   font-size: 11px;
   text-align: center;
   margin: 12px 0 4px;
-}
-.postcard h2 {
-  font-size: clamp(38px, 5.5vw, 84px);
-  margin: 18px 0 26px;
-}
-.postcard p {
-  font-size: clamp(17px, 1.4vw, 21px);
-  letter-spacing: -0.015em;
 }
 .kicker {
   color: var(--red);
@@ -339,10 +308,6 @@ summary::-webkit-details-marker {
   #valley {
     aspect-ratio: 1.72;
   }
-  .postcard {
-    padding-inline: 0;
-    gap: 5%;
-  }
   .job,
   .project {
     grid-template-columns: 1fr auto;
@@ -387,15 +352,6 @@ summary::-webkit-details-marker {
     font-size: 13px;
     padding: 0 12px;
   }
-  .postcard {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-  .postcard figure {
-    width: 80%;
-    max-width: 330px;
-    margin: 0 auto;
-  }
   .topline {
     font-size: 11px;
   }
@@ -432,4 +388,115 @@ summary::-webkit-details-marker {
   box-shadow: 0 3px 10px #20171330;
   font-size: 13px;
   transform: rotate(2deg);
+}
+html[data-night] {
+  color-scheme: dark;
+  --paper: #121921;
+  --ink: #f1eadb;
+  --red: #ff926f;
+  --rule: #39444c;
+}
+dialog,
+[data-night] .paper {
+  color: var(--ink);
+}
+#theme {
+  width: 44px;
+  padding: 0;
+}
+#lights {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+#track,
+.photos {
+  display: flex;
+  align-items: center;
+}
+#track {
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 22px 0 0;
+  padding: 22px 4px 0;
+  border-top: 1px solid var(--rule);
+}
+.lyric {
+  font:
+    italic clamp(18px, 2vw, 30px) Georgia,
+    serif;
+  margin-right: auto;
+}
+.lyric small {
+  display: block;
+  font: 13px DM;
+  margin-top: 6px;
+}
+.snapshot {
+  width: 66px;
+  height: 78px;
+  padding: 4px;
+  background: #fffaf0;
+  border: none;
+  border-radius: 3px;
+  transform: rotate(-8deg);
+  box-shadow: 0 3px 10px #0003;
+}
+.snapshot + .snapshot {
+  transform: rotate(7deg);
+  margin-left: -14px;
+}
+.snapshot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.snapshot:hover,
+.snapshot:focus-visible {
+  transform: translateY(-5px);
+  z-index: 1;
+}
+#photo {
+  width: min(94%, 610px);
+  padding: 16px;
+}
+#photo figure {
+  margin: 12px 0;
+}
+#photo form {
+  text-align: right;
+}
+#photo img {
+  width: 100%;
+  max-height: 66vh;
+  object-fit: contain;
+}
+audio {
+  max-width: 100%;
+}
+@media (max-width: 640px) {
+  #track {
+    gap: 14px;
+    padding-inline: 0;
+  }
+  .snapshot {
+    width: 46px;
+    height: 56px;
+  }
+  .lyric {
+    font-size: clamp(15px, 4.6vw, 22px);
+  }
+  .lyric small {
+    font-size: 11px;
+  }
+}
+.backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
 }

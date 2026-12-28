@@ -33,8 +33,26 @@
         >SK<span>✳</span></a
       >
       <nav>
-        <a href="#projects">Work</a><a href="#low-roar">Low Roar</a
-        ><a href="#experience">Experience</a><a href="#contact">Contact</a>
+        <a href="#projects">Work</a><a href="#experience">Experience</a
+        ><a href="#contact">Contact</a>
+        <button
+          id="theme"
+          aria-label="Night mode"
+          title="Night mode"
+          aria-pressed="false"
+        >
+          <svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M21 14A9.5 9.5 0 0 1 10 3a9.5 9.5 0 1 0 11 11Z" />
+          </svg>
+        </button>
       </nav>
     </header>
     <main>
@@ -57,18 +75,21 @@
             aria-label="Interactive clay valley. Move the parcel with A and D, change daylight with W and S, press R for rain or F for flowers."
             aria-describedby="instructions"
           ></canvas>
-          <a id="letter" hidden href="#low-roar">Read the postcard</a>
+          <canvas id="lights" aria-hidden="true"></canvas>
+          <a id="letter" hidden href="#track">See photos</a>
           <div class="paper">Valley Post <span id="postmark">01</span></div>
           <output id="message" aria-live="polite"
-            >Drag the yellow parcel to the radio tower.</output
+            >Send the yellow parcel to the lighthouse.</output
           >
         </div>
         <div class="under">
           <div id="instructions">
-            Drag the parcel, sun or cloud. Tap the grass to plant flowers.
+            Tap or drag the parcel, cloud or light. Paint flowers on the grass.
+            Aim the lighthouse.
           </div>
           <div class="studioTools">
-            <button id="keys">Keys</button><button id="save">Save print</button>
+            <button id="reset">Reset</button><button id="keys">Keys</button
+            ><button id="save">Save print</button>
           </div>
         </div>
         <dialog id="help">
@@ -76,50 +97,62 @@
           <p>
             Focus the scene and use A and D to move the parcel. W and S change
             the light. Press R to rain on the hillside, F to plant a flower, and
-            P to deliver the parcel.
+            P to deliver the parcel or Shift + P to bring it home. Tap the sky
+            to call the rain cloud. B rotates the lighthouse beam. Press Home to
+            reset the valley.
           </p>
           <form method="dialog"><button>Close</button></form>
         </dialog>
-      </section>
-      <section class="postcard" id="low-roar">
-        <figure>
-          <img
-            src="ryan.jpg"
-            width="1198"
-            height="1299"
-            alt="Ryan Karazija singing and playing guitar in Frankfurt in 2012."
-            loading="lazy"
-          />
-          <figcaption>
-            <a
-              href="https://commons.wikimedia.org/wiki/File:Ryan_Karazija_(low_quality).jpg"
-              >Stefan Flöper / Wikimedia Commons</a
-            >
-            /
-            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
-              >CC BY-SA 4.0</a
-            >
-          </figcaption>
-        </figure>
-        <div>
-          <span class="kicker">A note from the valley</span>
-          <h2>The space between deliveries.</h2>
-          <p>
-            In <em>Death Stranding</em>, a long walk can become a listening
-            room. A hillside opens up, a Low Roar song comes in, and for a few
-            minutes the landscape feels less empty.
-          </p>
-          <p>
-            Ryan Karazija started Low Roar after moving to Reykjavík. This
-            little valley is a quiet tribute to him and to the feeling of
-            carrying something a long way for someone else.
-          </p>
-          <a
-            class="interview"
-            href="https://www.voicemag.uk/interview/6753/interview-with-low-roar"
-            >Read Ryan’s interview</a
-          >
+        <div id="track" tabindex="-1">
+          <div class="photos">
+            <button class="snapshot" data-credit="porter">
+              <img
+                src="porter.jpg"
+                alt="Death Stranding porter cosplay at Pyrkon 2026"
+              />
+            </button>
+            <button class="snapshot" data-credit="ryan">
+              <img
+                src="ryan.jpg"
+                alt="Low Roar’s Ryan Karazija performing in Frankfurt, 2012"
+              />
+            </button>
+          </div>
+          <div class="lyric">
+            “Nobody loves me like you”<small>Low Roar · Ryan Karazija</small>
+          </div>
+          <button id="choose">Play local audio</button>
+          <input id="clip" type="file" accept="audio/*" hidden />
+          <audio controls hidden aria-label="Your local audio"></audio>
         </div>
+        <dialog id="photo">
+          <form method="dialog"><button>Close</button></form>
+          <figure>
+            <img alt="" />
+            <figcaption id="porter">
+              Death Stranding cosplay at Pyrkon ·
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Pyrkon_2026_58_-_Death_Stranding.jpg"
+                >Rose Abrams</a
+              >
+              ·
+              <a href="https://creativecommons.org/licenses/by/4.0/"
+                >CC BY 4.0</a
+              >
+            </figcaption>
+            <figcaption id="ryan">
+              Ryan Karazija, Frankfurt ·
+              <a
+                href="https://commons.wikimedia.org/wiki/File:Ryan_Karazija_(low_quality).jpg"
+                >Wikipedia/Stefan Flöper</a
+              >
+              ·
+              <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+                >CC BY-SA 4.0</a
+              >
+            </figcaption>
+          </figure>
+        </dialog>
       </section>
       <section id="projects">
         <div class="topline">
