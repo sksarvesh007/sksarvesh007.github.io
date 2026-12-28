@@ -423,16 +423,27 @@ dialog,
   padding: 22px 4px 0;
   border-top: 1px solid var(--rule);
 }
-.lyric {
+#track blockquote {
   font:
     italic clamp(18px, 2vw, 30px) Georgia,
     serif;
-  margin-right: auto;
+  flex: 1 1 260px;
+  margin: 0;
+  text-wrap: balance;
 }
-.lyric small {
+.song {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 650;
+}
+.song:hover circle {
+  fill: var(--red);
+}
+.song small {
   display: block;
   font: 13px DM;
-  margin-top: 6px;
+  margin-top: 3px;
 }
 .snapshot {
   width: 66px;
@@ -473,8 +484,14 @@ dialog,
   max-height: 66vh;
   object-fit: contain;
 }
-audio {
-  max-width: 100%;
+.snapshot:first-child {
+  width: 122px;
+}
+.snapshot:first-child img {
+  object-position: 32% center;
+}
+#photo:has(#porter:not([hidden])) {
+  width: min(94%, 980px);
 }
 @media (max-width: 640px) {
   #track {
@@ -485,10 +502,14 @@ audio {
     width: 46px;
     height: 56px;
   }
-  .lyric {
-    font-size: clamp(15px, 4.6vw, 22px);
+  #track blockquote {
+    flex-basis: 130px;
+    font-size: clamp(16px, 4.6vw, 22px);
   }
-  .lyric small {
+  .snapshot:first-child {
+    width: 82px;
+  }
+  .song small {
     font-size: 11px;
   }
 }

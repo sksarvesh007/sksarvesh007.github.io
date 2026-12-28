@@ -7,14 +7,14 @@ Send a parcel to the lighthouse, tap the sky to summon rain, brush flowers into 
 - A tap starts an eased trip with a little swing. Dragging keeps the original grab point for precise control. Drag-only delivery was awkward on phones. Reduced motion skips the travel and growth animations.
 - Aiming the lantern and calling clouds directly keeps the controls in the landscape. A separate settings panel would take room away from the scene.
 - The visitor’s system theme sets the initial palette. An explicit choice persists locally. A clock-based theme would ignore a visitor’s preference. The print includes the current sky and beam.
-- A short lyric and two overlapping photographs sit under the print controls. They replace the standalone tribute and navigation link. Each enlarged photograph links to its source and license. The Death Stranding image is a cosplay photograph from Pyrkon.
-- A local file picker plays audio from the visitor’s device through a temporary blob URL. No recording ships with the portfolio and the file stays in the browser.
+- An original line about taking the long way home and two overlapping photographs sit under the print controls. They replace the standalone tribute and navigation link. Each enlarged photograph links to its source and license. The Death Stranding image is a Director’s Cut gameplay screenshot from Steam.
+- The song link opens Low Roar’s official music video on YouTube. The previous file picker required visitors to supply a recording.
 
 ## Development
 
 Run `npm ci && npm run build` after changing valley.js or fallback.js. Serve the root with `python3 -m http.server 8722 --bind 127.0.0.1`. After changes to the static scenery, regenerate hills.webp with `python3 tests/bake.py http://127.0.0.1:8722/` in light mode. The fallback draws movable objects on a 2D canvas.
 
-Run tests/world.py and tests/no_gpu.py with Python Playwright, Chrome and the site URL as the first argument. They exercise normal and reduced motion, touch gestures, keyboard input, print export, theme persistence and local audio using a silent in-memory WAV.
+Run tests/world.py and tests/no_gpu.py with Python Playwright, Chrome and the site URL as the first argument. They exercise normal and reduced motion, touch gestures, keyboard input, print export, theme persistence and the gameplay screenshot and official music video link.
 
 ## Rendering measurement
 

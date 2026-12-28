@@ -1,5 +1,3 @@
-import io
-import wave
 import sys
 from playwright.sync_api import sync_playwright, expect
 
@@ -23,16 +21,11 @@ with sync_playwright() as p:
     expect(page.locator("#message")).to_contain_text("Beacon")
     page.locator(".snapshot").first.click()
     expect(page.locator("#photo")).to_be_visible()
+    expect(page.locator("#photo img")).to_have_attribute("src", "crossing.jpg")
+    page.wait_for_function("document.querySelector('#photo img').naturalWidth >= 1200")
     page.keyboard.press("Escape")
-
-    data = io.BytesIO()
-    with wave.open(data, "wb") as sample:
-        sample.setparams((1, 2, 8000, 0, "NONE", ""))
-        sample.writeframes(bytes(16000))
-    page.locator("#clip").set_input_files(
-        {"name": "silent.wav", "mimeType": "audio/wav", "buffer": data.getvalue()}
+    expect(page.locator("#track input, #track audio")).to_have_count(0)
+    expect(page.locator("#track a")).to_have_attribute(
+        "href", "https://www.youtube.com/watch?v=wOIOlzJiBnc"
     )
-    page.wait_for_function("document.querySelector('audio').duration === 1")
-    page.locator("audio").evaluate("a => a.play()")
-    page.wait_for_function("document.querySelector('audio').currentTime > 0")
-    print("Night mode, beacon, photos and local playback passed")
+    print("Night mode, beacon, gameplay photo and official song link passed")

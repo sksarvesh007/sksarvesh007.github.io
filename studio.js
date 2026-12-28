@@ -78,15 +78,3 @@ for (const button of document.querySelectorAll(".snapshot")) {
     photo.showModal();
   };
 }
-const clip = document.querySelector("#clip");
-const player = document.querySelector("#track audio");
-const choose = document.querySelector("#choose");
-choose.onclick = () => clip.click();
-clip.onchange = () => {
-  if (!clip.files.length) return;
-  if (player.src) URL.revokeObjectURL(player.src);
-  player.src = URL.createObjectURL(clip.files[0]);
-  player.hidden = false;
-  choose.textContent = "Change audio";
-  player.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
-};
