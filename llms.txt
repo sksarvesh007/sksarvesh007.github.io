@@ -12,3 +12,7 @@
 - **SVGScrub** ($29 one-time): 100% local SVG extractor, XSS sanitizer, currentColor optimizer & React TSX / CSS data-URI converter. (https://sksarvesh007.github.io/svgscrub/)
 - **ClauseGuard** ($49 one-time): 100% local contract risk scanner for freelancers & agencies: flags uncapped liability, IP grabs, auto-renewals & redlines. (https://sksarvesh007.github.io/clauseguard/)
 - **UTMLedger** ($29 one-time): 100% local UTM linter & clean URL builder: catches uppercase/typo drift, validates landing-page links & detects GA4/Meta/GTM. (https://sksarvesh007.github.io/utmledger/)
+
+## Python projects
+
+- [AgentUX](https://sksarvesh007.github.io/agentux/) compares SDK choices in coding agents. [Study results](https://sksarvesh007.github.io/agentux/requests-vs-httpx/) and [SDK documentation guide](https://sksarvesh007.github.io/agentux/sdk-documentation-guide/).
